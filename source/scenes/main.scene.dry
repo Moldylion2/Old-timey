@@ -55,6 +55,8 @@ max-cards: 4
 
 [? if year = 1928 and month = 2 : The Norwegian Labour party fall from power after only 18 days following a vote of no confidence after Prime minister Hornsrud refused to authorise a guarantee fund for struggling banks. Another one down... ?]
 
+[? if year = 1928 and month = 6 : The German Social Democrats form their second ever government under Chancellor Hermann Müller, after almost 5 years in opposition and almost 10 years without leading. The German are back in control! And with the economy in much better shape, they could really make something with this. ?]
+
 - @party
 - @govt
 - @eco
