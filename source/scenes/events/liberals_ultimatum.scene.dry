@@ -4,7 +4,6 @@ on-arrival: {!
 Q.liberals_ultimatum_seen = 1;
 Q.liberals_goals_completed = 1;
 Q.liberals_score = 4;
-
 if (Q.welfare_goal && !Q.welfare_goal_completed) {
     Q.liberals_goals_completed = 0;
     Q.liberals_score -= 1;
@@ -21,7 +20,7 @@ if (Q.agricultural_goal && !Q.agriculture_goal_completed) {
     Q.liberals_goals_completed = 0;
     Q.liberals_score -= 1;
 }
-if (Q.communists_goal && !Q.communists_goal_completed {
+if (Q.communists_goal && !Q.communists_goal_completed) {
     Q.liberals_goals_completed = 0;
     Q.liberals_score -= 1;
 }
