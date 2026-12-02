@@ -19,7 +19,7 @@ The Liberals presents us with a list of demands, and a few of their red lines.
 
 [? if tax_goal = 1 : - Cut taxes ?]
 
-[? if agricultural_goal = 1 : - Persue some agricultural nationalisation ?]
+[? if agricultural_goal = 1 and liberal_party_leader = "Lloyd George" : - Persue some agricultural nationalisation ?]
 
 [? if communists_goal = 1 : - Persecute Communists ?]
 
