@@ -43,7 +43,9 @@ max-cards: 4
 
 [? if year == 1924 and month == 10 : The Swedish Social Democrats secure 41% of the vote in their general election, allowing Hjalmar Branting to form his third government. ?]
 
-[? if year == 1925 and month == 1 : The Swedish Social Democratic government of Hjalmar Branting falls after 3 months, a record low compared to his past 2 short lived governments ?]
+[? if year == 1925 and month == 1 : Swedish Prime Minister Hjalmar Branting dies months after catching influenza, causing inflammation of the lungs and resulting in phlebitis. He will be remembered as the socialist leader who brought his party into the mainstream. He is succeeded by Minister of Commerce and Industry Richard Sandler. ?]
+
+[? if year == 1926 and month == 6 : The Swedish soc dems under Prime Minister Sandler are ousted following a vote of no confidence after his government refused to deny payment to workers at the Stripa mine who were on strike. Liberal Carl Ekman forms a minority government instead. ?]
 
 [? if year == 1926 and month == 12 : The Danish soc dems lose power in latest election to the conservative Venstre. The election called after Stauning's government lost toleration from the social liberals over proposed plans to subsidise struggling industry, paid for by increasing tax for wealthier citizens. ?] 
 
