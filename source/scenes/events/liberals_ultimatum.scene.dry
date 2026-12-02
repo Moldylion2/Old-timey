@@ -40,26 +40,34 @@ new-page: true
 tags: event
 go-to: goals_success if liberals_goals_completed; goals_failed if not liberals_goals_completed
 
-= KPD Goals
+= Liberal Demands
 
-At the start of this government, the KPD presented a list of goals for the coalition:
+After our first year, the Liberals gave us a list of policy concessions:
+
+[? if capital_levy_goal = 0 : - Do not enact the Capital Levy - [? if capital_levy_goal_completed : success ?][? if not capital_levy_goal_completed: failed ?] ?]
+
+[? if tax_goal = 1 : - Cut taxes - [? if tax_goal_completed : success ?][? if not tax_goal_completed: failed ?] ?]
 
 [? if welfare_goal = 1 : - Expand social welfare programs - [? if welfare_goal_completed : success ?][? if not welfare_goal_completed: failed ?] ?]
 
-[? if agriculture_goal = 1 : - Enact a land reform program. - [? if agriculture_goal_completed : success ?][? if not agriculture_goal_completed: failed ?] ?]
+[? if agriculture_goal = 1 and liberal_party_leader = "Lloyd George" : - Persue some agricultural nationalisation. - [? if agriculture_goal_completed : success ?][? if not agriculture_goal_completed: failed ?] ?]
+
+[? if communists_goal = 1 : - Persecute Communists - [? if communists_goal_completed : success ?][? if not communists_goal_completed: failed ?] ?]
 
 [? if economy_goal = 1 : - Start substantial nationalization of the economy. - [? if economy_goal_completed : success ?][? if not economy_goal_completed: failed ?] ?]
 
-[? if finance_goal = 1 : - Make taxes more progressive. - [? if finance_goal_completed : success ?][? if not finance_goal_completed: failed ?] ?]
+[? if labor_goal = 1 : - Seek compromise in labour disputes. - [? if labor_goal_completed : success ?][? if not labor_goal_completed: failed ?] ?]
 
-[? if labor_goal = 1 : - Support workers in labor disputes. - [? if labor_goal_completed : success ?][? if not labor_goal_completed: failed ?] ?]
+[? if electoral_goal = 1 : - Pass bill for Preportional Representation - [? if electoral_goal_completed : success ?][? if not electoral_goal_completed: failed ?] ?]
 
-[? if foreign_goal = 1 : - Improve our relations with the Soviet Union. - [? if foreign_goal_completed : success ?][? if not foreign_goal_completed: failed ?] ?]
+[? if womens_goal = 1 : - Equalise voting rights for men and women - [? if womens_goal_completed : success ?][? if not womens_goal_completed: failed ?] ?]
 
-[? if reichswehr_goal = 1 : - Reduce funding for the Reichswehr. - [? if reichswehr_goal_completed : success ?][? if not reichswehr_goal_completed: failed ?] ?]
+[? if foreign_goal = 1 : - Put something for foreign policy - [? if foreign_goal_completed : success ?][? if not foreign_goal_completed: failed ?] ?]
+
+[? if reichswehr_goal = 1 : - Reduce funding for the Army. - [? if reichswehr_goal_completed : success ?][? if not reichswehr_goal_completed: failed ?] ?]
 
 @goals_failed
-on-arrival: cpgb_relation -= 10; workers_spd -= 8; unemployed_spd -= 8;
+on-arrival: cpgb_relation -= 10; workers_labour -= 8; unemployed_labour -= 8;
 
 Unfortunately, we have failed to accomplish all of the goals the KPD set out. They plan to call a vote of no confidence against our government, and have already begun mounting a propaganda campaign to delegitimize our government in the eyes of the workers.
 
