@@ -3,12 +3,25 @@ view-if: (in_popular_front or in_left_front) and (liberals_ultimatum_timer = 0 o
 on-arrival: {!
 Q.liberals_ultimatum_seen = 1;
 Q.liberals_goals_completed = 1;
-Q.liberals_score = 6;
+Q.liberals_score = 4;
+
 if (Q.welfare_goal && !Q.welfare_goal_completed) {
     Q.liberals_goals_completed = 0;
     Q.liberals_score -= 1;
 }
-if (Q.agriculture_goal && !Q.agriculture_goal_completed) {
+if (Q.tax_goal && !Q.tax_goal_completed) {
+    Q.liberals_goal_completed = 0;
+    Q.liberals_score -= 1;
+}
+if (Q.electoral_goal && !Q.electoral_goal_completed) {
+    Q.liberals_goal_completed = 0;
+    Q.liberals_score -= 1;
+}
+if (Q.agricultural_goal && !Q.agriculture_goal_completed) {
+    Q.liberals_goals_completed = 0;
+    Q.liberals_score -= 1;
+}
+if (Q.communists_goal && !Q.communists_goal_completed {
     Q.liberals_goals_completed = 0;
     Q.liberals_score -= 1;
 }
@@ -21,6 +34,10 @@ if (Q.finance_goal && !Q.finance_goal_completed) {
     Q.liberals_score -= 1;
 }
 if (Q.labor_goal && !Q.labor_goal_completed) {
+    Q.liberals_goals_completed = 0;
+    Q.liberals_score -= 1;
+}
+if (Q.womens_goal && !Q.womens_goal_completed) {
     Q.liberals_goals_completed = 0;
     Q.liberals_score -= 1;
 }
@@ -50,7 +67,7 @@ After our first year, the Liberals gave us a list of policy concessions:
 
 [? if welfare_goal = 1 : - Expand social welfare programs - [? if welfare_goal_completed : success ?][? if not welfare_goal_completed: failed ?] ?]
 
-[? if agriculture_goal = 1 and liberal_party_leader = "Lloyd George" : - Persue some agricultural nationalisation. - [? if agriculture_goal_completed : success ?][? if not agriculture_goal_completed: failed ?] ?]
+[? if agricultural_goal = 1 and liberal_party_leader = "Lloyd George" : - Persue some agricultural nationalisation. - [? if agricultural_goal_completed : success ?][? if not agricultural_goal_completed: failed ?] ?]
 
 [? if communists_goal = 1 : - Persecute Communists - [? if communists_goal_completed : success ?][? if not communists_goal_completed: failed ?] ?]
 
