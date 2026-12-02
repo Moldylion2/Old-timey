@@ -15,7 +15,7 @@ tags: event
 
 The Liberals presents us with a list of demands, and a few of their red lines.
 
-[? if capital_levy = 0 : - No capital Levy!!!! ?]
+[? if capital_levy_goal = 0 : - No capital Levy!!!! ?]
 
 [? if tax_goal = 1 : - Cut taxes ?]
 
@@ -23,7 +23,7 @@ The Liberals presents us with a list of demands, and a few of their red lines.
 
 [? if communists_goal = 1 : - Persecute Communists ?]
 
-[? if labor_goal = 1 : - Seek compromise in labor disputes. ?]
+[? if labor_goal = 1 : - Seek compromise in labour disputes. ?]
 
 [? if electoral_goal = 1 : - Pass bill for Preportional Representation ?]
 
