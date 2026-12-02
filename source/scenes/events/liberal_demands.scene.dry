@@ -27,8 +27,8 @@ The Liberals presents us with a list of demands, and a few of their red lines.
 
 [? if electoral_goal = 1 : - Pass bill for Preportional Representation ?]
 
-#[? if womens_goal = 1 : - Equalise voting rights for men and women ?]
+[? if womens_goal = 1 : - Equalise voting rights for men and women ?]
 
-[? if reichswehr_goal = 1 : - Reduce funding for the Military. ?]
+[? if reichswehr_goal = 1 : - Reduce funding for the Army. ?]
 
 4 of these are to be fulfilled a year. Otherwise, they will call a vote of no confidence on our government
