@@ -39,7 +39,7 @@ max-cards: 4
 
 [? if year == 1923 and month == 10 : Prime Minister Baldwin calls on the king to dissolve parliament. The next elections are slated for December of this year. ?]
 
-[? if year == 1924 and month == 4 : The Danish Social Democratic Party form their first ever minority government under Thorvald Stauning, with liberal toleration following their election. ?]
+[? if year == 1924 and month == 4 : The Danish Social Democratic Party form their first ever minority government under Thorvald Stauning, with liberal toleration following their election this month. ?]
 
 [? if year == 1924 and month == 10 : The Swedish Social Democrats secure 41% of the vote in their general election, allowing Hjalmar Branting to form his third government. ?]
 
