@@ -415,6 +415,16 @@ The Liberals have withdrawn their confidence and carried a motion of no confiden
 
 The Liberals have withdrawn their confidence and carried a motion of no confidence in the government. Parliament is dissolved and fresh elections are called.
 
+- @Lloyd_George_prime_minister
+title: Lloyd George for Prime Minister
+subtitle: Will the former prime minister once again head a British Government?
+on-arrival: prime_minister = "Lloyd George"; prime_minister_party = "Liberal";
+
+- @Mond_prime_minister
+title: Alfred Mond for Prime Minister
+subtitle: Could we make Alfred Mond Prime Minister???
+on-arrival: prime_minister = "Mond"; prime_minister_party = "Liberal";
+
 @turati
 title: Filippo Turati for Prime Minister
 subtitle: Turati leads the <span style="color:#FF6961">reformist</span> wing, and is an acceptable candidate for Prime Minister.
@@ -630,7 +640,7 @@ With the coalition agreed upon, it is time to choose a Prime Minister.
 With the coalition agreed upon, we should make do on our promises.
 
 - @Lloyd_George_prime_minister
-- @Mond_prime_minister: Could we make Alfred Mond Prime Minister?
+- @Mond_prime_minister
 
 @ministries
 
