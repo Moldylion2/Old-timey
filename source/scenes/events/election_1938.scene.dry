@@ -256,7 +256,6 @@ on-arrival: opposition_party = "Labour";
 - @labour_majority_option: Labour Majority
 - @liberals_majority_option: Liberal Majority
 - @conservative_majority_option: Conservative Majority
-- @lib_lab_coalition_option
 - @no_majority_one: Hung Parliament.
 
 
@@ -266,6 +265,7 @@ on-arrival: opposition_party = "Labour";
 - @labour_majority_option: Labour Majority
 - @liberals_majority_option: Liberal Majority
 - @conservative_majority_option: Conservative Majority
+- @lib_lab_coalition_option
 - @no_majority: Hung Parliament.
 
 @no_majority_one
