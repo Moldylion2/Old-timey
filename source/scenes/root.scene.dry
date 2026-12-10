@@ -652,7 +652,7 @@ this.state.disableSaves = true;
 go-to: 1928_main
 
 @1928_main
-audio: shuffle music/long_way_to_tipperary.mp3 music/Gallant_Forty_Twa.mp3 music/the_quartermasters_store.mp3 music/goodbye_ee.mp3
+audio: shuffle music/long_way_to_tipperary.mp3 music/Gallant_Forty_Twa.mp3 music/the_quartermasters_store.mp3 music/goodbye_ee.mp3 music/my_old_man_said.mp3
 new-page: true
 go-to: main if difficulty >= 0; main.main_easy if difficulty < 0
 
