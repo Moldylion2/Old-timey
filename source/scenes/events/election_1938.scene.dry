@@ -256,6 +256,7 @@ on-arrival: opposition_party = "Labour";
 - @labour_majority_option: Labour Majority
 - @liberals_majority_option: Liberal Majority
 - @conservative_majority_option: Conservative Majority
+- @lib_lab_coalition_option
 - @no_majority_one: Hung Parliament.
 
 
@@ -314,6 +315,49 @@ unavailable-subtitle: The Liberals did not win a majority.
 on-arrival: prime_minister = "Asquith"; prime_minister_party = "Liberal"; liberals_in_government = 1; foreign_minister_party = "Liberal"; foreign_minister = "Simon"; home_secretary_party = "Liberal"; home_secretary = "Samuel"; attorney_general_party = "Liberal"; attorney_general = "Hopkinson"; labour_minister_party = "Liberal"; labour_minister = "Harris"; secretary_of_state_for_war_party = "Liberal"; secretary_of_state_for_war = "Benn"; health_minister_party = "Liberal"; health_minister = "Addison"; chancellor_of_the_exchequer_party = "Liberal"; chancellor_of_the_exchequer = "Runciman"; agriculture_minister_party = "Liberal"; agriculture_minister = "Rew";
 achievement: majority_party
 
+@lib_lab_coalition 
+title: Open negotiations with the <span style="font-weight: bold; color:#FFBF00;">Liberal Party</span>.
+subtitle: <span style="font-weight: bold; color:#FFBF00">**Liberals**</span> + <span style="font-weight: bold; color:#E4003B;">Labour</span> : ([+ lib_lab_coalition_r +]%). Are we doing this?
+view-if: lib_lab_coalition_r >= 50 and lib_lab_coalition_failed = 0
+choose-if: participating = 1 and liberals_relation >= liberals_min_relations and liberals_negotiations_failed = 0 and capital_levy = 0 and lib_lab_coalition_failed = 0
+on-arrival: {!
+Q.labour_in_government = 1;
+Q.liberals_in_government = 1;
+
+Q.lib_lab_coalition = 1;
+Q.in_coalition = 1;
+Q.in_unstable_coalition = 1;
+
+Q.foreign_minister_party = "Liberal"; 
+if (Q.ds_allies == 1) {
+    Q.interior_minister_party = Q.ds_name;
+} else {
+    Q.interior_minister_party = "PSRI"; 
+}
+Q.justice_minister_party = "Liberal";
+if (Q.ds_allies == 1) {
+    Q.labour_minister_party = Q.ds_name; 
+} else {
+    Q.labour_minister_party = "PSRI";
+}
+Q.finance_minister_party = "Liberal";
+if (Q.ds_allies == 1) {
+    Q.treasury_minister_party = Q.ds_name; 
+} else {
+    Q.treasury_minister_party = "PSRI"; 
+}
+Q.treasury_minister_party = "Liberal"; 
+Q.agriculture_minister_party = "PSRI"; 
+if (Q.pri_allies == 1) {
+    Q.public_education_minister_party = "PRI"; 
+} else {
+    Q.public_education_minister_party = "PSRI"; 
+}
+Q.public_works_minister_party = "PPI";
+!}
+on-departure: liberal_negotiations = 0
+go-to: lib_demands
+
 @no_majority
 title: There is a hung Parliament.
 view-if: hung_parliament == 1 and labour_r <= 50 and tories_r <= 50 and liberals_r <= 50
@@ -370,3 +414,208 @@ on-departure: next_election_year = year; next_election_month = month; in_electio
 The Liberals have withdrawn their confidence and carried a motion of no confidence in the government. Parliament is dissolved and fresh elections are called.
 
 The Liberals have withdrawn their confidence and carried a motion of no confidence in the government. Parliament is dissolved and fresh elections are called.
+
+@turati
+title: Filippo Turati for Prime Minister
+subtitle: Turati leads the <span style="color:#FF6961">reformist</span> wing, and is an acceptable candidate for Prime Minister.
+choose-if: reformists_defect = 0
+unavailable-subtitle: Turati is no longer a member of the <span style="font-weight: bold; color:#ED2855">[+ psi_name +]</span>.
+on-arrival: psi_in_government = 1; prime_minister = "Turati"; prime_minister_party = psi_name;
+go-to: ministries
+
+Filippo Turati's appointment as Prime Minister is approved by all our potential allies.
+
+@bissolati
+title: Leonida Bissolati for Prime Minister
+view-if: not bissolati_dead
+subtitle: Bissolati is a prominent leader of the <span style="font-weight: bold; color:#FFC0CB;">PSRI</span>, formerly affiliated with the <span style="font-weight: bold; color:#ED2855">[+ psi_name +]</span>.
+on-arrival: psi_in_government = 1; prime_minister = "Bissolati"; prime_minister_party = "PSRI"; leverage += 5; maximalist_dissent += 2; communist_dissent += 5;
+go-to: ministries
+
+This is highly unexpected, but Bissolati's <span style="font-weight: bold; color:#ED2855">[+ psi_name +]</span> roots, as well as his committment to <span style="color:#ED2855">socialism</span>, leaves little grumbling from our party.
+
+@bonomi
+title: Ivanoe Bonomi for Prime Minister
+view-if: bissolati_dead
+subtitle: Bonomi is a prominent leader of the <span style="font-weight: bold; color:#FFC0CB;">PSRI</span>, formerly affiliated with the <span style="font-weight: bold; color:#ED2855">[+ psi_name +]</span>.
+on-arrival: psi_in_government = 1; prime_minister = "Bonomi"; prime_minister_party = "PSRI"; leverage += 5; maximalist_dissent += 4; communist_dissent += 7;
+go-to: ministries
+
+This is highly unexpected, but Bonomi's <span style="font-weight: bold; color:#FFC0CB;">PSRI</span> roots leaves merely some grumbling from our party.
+
+@orlando
+title: Let the <span style="font-weight: bold; color:#FFD700;">[+ ldr_name +]</span> have their Prime Minister. This will improve our leverage.
+subtitle: Vittorio Emanuele Orlando will be reappointed Prime Minister. This is unexpected and will cause internal dissent, but may give us a better position in negotiating for other cabinet positions.
+on-arrival: reformist_dissent += 5; maximalist_dissent += 5; communist_dissent += 10; ldr_relation += 10; ds_relation += 5; prime_minister = "Orlando"; prime_minister_party = ldr_name; psi_in_government = 1; leverage += 10
+go-to: ministries
+
+@giolitti
+title: Let the <span style="font-weight: bold; color:#0047AB;">[+ ul_name +]</span> have their Prime Minister. This will improve our leverage.
+subtitle: Giovanni Giolitti will be reappointed Prime Minister. Allowing Giolitti to become Prime Minister is unexpected, and controversial within the party.
+on-arrival: reformist_dissent += 7; maximalist_dissent += 9; communist_dissent += 12; ldr_relation += 5; ul_relation += 10; prime_minister = "Giolitti"; prime_minister_party = ul_name; psi_in_government = 1; leverage += 10
+go-to: ministries
+
+This is highly unexpected, and many in the <span style="color:#DC143C">centre</span> and even the <span style="color:#FF6961">reformists</span> of our party are criticizing this decision.
+
+@gasperi
+title: Let the <span style="font-weight: bold; color:#87CEFA;">People's Party</span> have their Prime Minister. This will improve over leverage.
+subtitle: Alcide De Gasperi will be appointed Prime Minister. This is unexpected and will cause internal dissent, but may give us a better position in negotiating for other cabinet positions.
+on-arrival: reformist_dissent += 5; maximalist_dissent += 5; communist_dissent += 10; ppi_relation += 10; prime_minister = "De Gasperi"; prime_minister_party = "PPI"; psi_in_government = 1; leverage += 5
+go-to: ministries
+
+This is highly unexpected, and many in the <span style="color:#DC143C">centre</span> and even the <span style="color:#FF6961">reformists</span> of our party are criticizing this decision.
+
+@liberal_demands
+go-to: l_demands_menu
+
+Having met with Lloyd George and other senior Liberals, they have put forward a series of demands we are to either complete or policies we cannot change while in government together.
+While similar to their prior demands it does look like we have a bit of wiggle room to negotiate, but we can't outright refuse them. What do we do?
+
+**We will have one year to complete the crackdown of violence if given to us.**
+
+Some major ones include: Strike settling, Constitutional Reform, and Nationalisations,
+
+While some minor ones are: Budget Surplus, Foreign Affairs and Soviet Aid.
+
+@l_demands_menu
+
+- #libdem_major
+- #libdem_minor
+- @refuse_libdem
+- @finalise_libdem
+- #drop_libdem_major
+- #drop_libdem_minor
+
+@liberal_reform
+title: Agree to only see compromise in our settling of strikes  that occur.
+subtitle: While a small thing, it could hurt our image with the working class in the long run.
+tags: libdem_major
+view-if: liberal_reform_accepted = 0
+on-arrival: liberal_reform_accepted = 1; liberal_negotiations += 20;
+go-to: l_demands_menu
+
+This is a major point of conjecture for the <span style="color:#0047AB;">Libe</span><span style="color:#FFD700;">rals</span>, and secures us significant progress in negotiations.
+
+@liberal_pm
+title: Let the liberals get the Prime Minister position
+subtitle: It would be a huge concession given we're the larger party
+tags: libdem_major
+view_if: liberal_pm_accepted = 0
+on-arrival: liberal_pm_accepted = 1; liberal_negotiations += 30;
+go-to:l_demands_menu
+
+@liberal_crackdown
+title: To call an immediate election upon the enactment of Preportional Representation.
+subtitle: The liberals know this will give them more seats, and thus more leverage for cabinet positions.
+tags: libdem_major
+view-if: liberal_crackdown_accepted = 0
+on-arrival: liberal_crackdown_accepted = 1; liberal_negotiations += 20;
+go-to: l_demands_menu
+
+This is a major point of conjecture for the <span style="color:#0047AB;">Libe</span><span style="color:#FFD700;">rals</span>, and secures us significant progress in negotiations.
+
+@liberal_nationalisation
+title: Agree to not carry out any nationalisations, any cancel any that may be ongoing.
+subtitle: This will limit our ability to reform the current economic system.
+tags: libdem_major
+view-if: liberal_nationalisation_accepted = 0
+on-arrival: liberal_nationalisation_accepted = 1; liberal_negotiations += 20;
+go-to: l_demands_menu
+
+This is a major point of conjecture for the <span style="color:#0047AB;">Libe</span><span style="color:#FFD700;">rals</span>, and secures us significant progress in negotiations.
+
+@liberal_budget
+title: Maintain a budget surplus.
+subtitle: This will limit our ability to conduct government policy. [? if budget < 0 : We will be inheriting a deficit, so we will have to implement temporary austerity. ?]
+tags: libdem_minor
+view-if: liberal_budget_accepted = 0
+on-arrival: liberal_budget_accepted = 1; liberal_negotiations += 10;
+go-to: l_demands_menu
+
+This is a minor point of conjecture for the <span style="color:#0047AB;">Libe</span><span style="color:#FFD700;">rals</span>, and secures us some progress in negotiations.
+
+@liberal_foreign
+title: Maintain our current alignment with the <span style="font-weight: bold; color:#C8102E">Ent</span><span style="font-weight: bold; color:#000091">ente</span>.
+subtitle: This will hamper our actions if we are to control the Foreign Ministry.
+tags: libdem_minor
+view-if: liberal_foreign_accepted = 0
+on-arrival: liberal_foreign_accepted = 1; liberal_negotiations += 10;
+go-to: l_demands_menu
+
+This is a minor point of conjecture for the <span style="color:#0047AB;">Libe</span><span style="color:#FFD700;">rals</span>, and secures us some progress in negotiations.
+
+@liberal_aid
+title: Reject any form of aid to the <span style="font-weight: bold; color:#CC0000">Soviet Union</span>.
+subtitle: This will limit our ability to improve relations with the <span style="font-weight: bold; color:#CC0000">Soviet Union</span>.
+tags: libdem_minor
+view-if: liberal_aid_accepted = 0
+on-arrival: liberal_aid_accepted = 1; liberal_negotiations += 10;
+go-to: l_demands_menu
+
+This is a minor point of conjecture for the <span style="color:#0047AB;">Libe</span><span style="color:#FFD700;">rals</span>, and secures us some progress in negotiations.
+
+@drop_liberal_reform
+title: Drop our promise to reject land reform.
+tags: drop_libdem_major
+view-if: liberal_reform_accepted = 1
+on-arrival: liberal_reform_accepted = 0; liberal_negotiations -= 20;
+go-to: l_demands_menu
+
+@drop_liberal_pm
+title: Drop our promise to let the liberals get the Premiership.
+tags: drop_libdem_major
+view_if: liberal_pm_accepted = 1
+on-arrival: liberal_pm_accepted = 0; liberal_negotiations -= 30;
+go-to:l_demands_menu
+
+@drop_liberal_crackdown
+title: Drop our promise to crack down on street violence.
+tags: drop_libdem_major
+view-if: liberal_crackdown_accepted = 1
+on-arrival: liberal_crackdown_accepted = 0; liberal_negotiations -= 20; liberal_crackdown_timer = 0;
+go-to: l_demands_menu
+
+@drop_liberal_nationalisation
+title: Drop our promise to reject nationalisation.
+tags: drop_libdem_major
+view-if: liberal_nationalisation_accepted = 1
+on-arrival: liberal_nationalisation_accepted = 0; liberal_negotiations -= 20;
+go-to: l_demands_menu
+
+@drop_liberal_budget
+title: Drop our promise to maintain a surplus.
+tags: drop_libdem_minor
+view-if: liberal_budget_accepted = 1
+on-arrival: liberal_budget_accepted = 0; liberal_negotiations -= 10;
+go-to: liberal_demands
+
+@drop_liberal_foreign
+title: Drop our promise to keep alignment with the <span style="font-weight: bold; color:#C8102E">Ent</span><span style="font-weight: bold; color:#000091">ente</span>.
+tags: drop_libdem_minor
+view-if: liberal_foreign_accepted = 1
+on-arrival: liberal_foreign_accepted = 0; liberal_negotiations -= 10;
+go-to: l_demands_menu
+
+@drop_liberal_aid
+title: Drop our promise to reject aid to the <span style="font-weight: bold; color:#CC0000">Soviet Union</span>.
+tags: drop_libdem_minor
+view-if: liberal_aid_accepted = 1
+on-arrival: liberal_aid_accepted = 0; liberal_negotiations -= 10;
+go-to: l_demands_menu
+
+@refuse_libdem
+title: It seems we cannot come to an agreement.
+subtitle: Maybe one with the <span style="font-weight: bold; color:#87CEFA;">Catholics</span> might work?
+on-departure: ldr_negotiations_failed = 1
+go-to: coalition_menu 
+
+@finalise_libdem
+title: It seems we've come to an agreement.
+subtitle: It's a bit unsteady, but we did it!
+choose-if: liberal_negotiations >= liberal_negotiations_min
+unavailable-subtitle: The <span style="color:#0047AB;">Libe</span><span style="color:#FFD700;">rals</span> are not satisfied with the current arrangement.
+on-departure: liberal_coalition_failed = 0; 
+
+With the coalition agreed upon, it is time to choose a Prime Minister.
+
+- @Macdonald
