@@ -356,7 +356,7 @@ if (Q.pri_allies == 1) {
 Q.public_works_minister_party = "PPI";
 !}
 on-departure: liberal_negotiations = 0
-go-to: lib_demands
+go-to: liberal_demands
 
 @no_majority
 title: There is a hung Parliament.
@@ -615,7 +615,149 @@ subtitle: It's a bit unsteady, but we did it!
 choose-if: liberal_negotiations >= liberal_negotiations_min
 unavailable-subtitle: The <span style="color:#0047AB;">Libe</span><span style="color:#FFD700;">rals</span> are not satisfied with the current arrangement.
 on-departure: liberal_coalition_failed = 0; 
+go-to: chooseable_pm if not liberal_pm_accepted; nonchooseable_pm if liberal_pm_accepted
 
 With the coalition agreed upon, it is time to choose a Prime Minister.
 
-- @Macdonald
+@chooseable_pm
+
+With the coalition agreed upon, it is time to choose a Prime Minister.
+
+- @macdonald_prime_minister
+
+@nonchooseable_pm
+
+With the coalition agreed upon, we should make do on our promises.
+
+- @Lloyd_George_prime_minister
+- @Mond_prime_minister: Could we make Alfred Mond Prime Minister?
+
+@ministries
+
+We can pick from any number of ministries. Controlling a ministry allows us to directly effect policy in that area.
+
+- #mins_1919
+- #drop_mins_1919
+
+@labour
+title: Labour Ministry
+subtitle: Taking the Labour Ministry is expected of us.
+unavailable-subtitle: We do not have enough leverage.
+tags: mins_1919
+choose-if: leverage >= 5
+view-if: labour_minister_party != liberals_name
+on-arrival: leverage -= 5; labour_minister_party = labour_name; labour_minister = "Shaw"
+go-to: ministries
+
+Tom Shaw has been appointed Minister of Labour.
+
+@interior
+title: Home Office
+subtitle: The Home Office controls domestic security.
+unavailable-subtitle: We do not have enough leverage.
+tags: mins_1919
+choose-if: leverage >= 10
+view-if: home_secretary_party != labour_name
+on-arrival: leverage -= 10; interior_minister_party = labour_name; home_secretary = "Henderson"
+go-to: ministries
+
+Arthur Henderson has been appointed Home Secretary.
+
+@finance
+title: Chancellor of the Exchequer
+subtitle: The Chancellor controls the government budget and taxes.
+unavailable-subtitle: [? if leverage < 10 : We do not have enough leverage. ?]
+tags: mins_1919
+choose-if: leverage >= 10
+view-if: chancellor_of_the_exchequer_party  != labour_name
+on-arrival: leverage -= 10; chancellor_of_the_exchequer_party = labour_name; chancellor_of_the_exchequer = "Snowden"
+go-to: ministries
+
+Philip Snowden has been appointed Chancellor of the Exchequer.
+
+@justice
+title: Attorney General
+subtitle: The Attorney General controls the courts.
+unavailable-subtitle: We do not have enough leverage.
+tags: mins_1919
+choose-if: leverage >= 10 
+view-if: attorney_general_party != psi_name
+on-arrival: leverage -= 10; attorney_general_party = labour_name; justice_minister = "Hastings"
+go-to: ministries
+
+Sir Patrick Hastings has been appointed Attorney General
+
+Arturo Vella of the <span style="font-weight: bold; color:#ed2855">[+ psi_name +]</span> has been appointed Public Works Minister.
+
+@foreign
+title: Foreign Ministry
+subtitle: The Foreign Ministry dictates our foreign policy.
+unavailable-subtitle: We do not have enough leverage.
+tags: mins_1919
+choose-if: leverage >= 10 
+view-if: foreign_minister_party != labour_name
+on-arrival: leverage -= 10; foreign_minister_party = labour_name; foreign_minister = "MacDonald"
+go-to: ministries
+
+@agriculture
+title: Agricultural Ministry
+subtitle: The Agricultural Ministry dictates our agricultural policy.
+unavailable-subtitle: We do not have enough leverage.
+choose-if: leverage >= 5 
+view-if: agriculture_minister_party != labour_name
+on-arrival: leverage -= 5; agriculture_minister_party = labour_name; agriculture_minister = BuxtonGraziadei"
+go-to: ministries
+tags: mins_1919
+
+Noel Buxton has been appointed Agriculture Minister.
+
+@no_more
+title: No more ministries.
+subtitle: [? if leverage >= 10 : We still have some more leverage to gain ministries. ?][? if leverage < 10 : We do not have much leverage left. ?] 
+on-arrival: election_seen = 1;
+tags: mins_1919
+
+This coalition arrangement is tolerable to all.
+
+@drop_labour
+title: Drop the Labour Ministry.
+view-if: labour_minister_party = labour_name
+on-arrival: labour_minister_party = "Liberal"; labour_minister = "Harris";  leverage += 5;
+tags: drop_mins_1919
+go-to: ministries
+
+@drop_interior
+title: Drop the Home Office
+view-if: home_secretary_party = labour_name
+on-arrival: home_secretary_party = "Liberal"; home_secretary = "Samuel"; leverage += 10;
+tags: drop_mins_1919
+go-to: ministries
+
+@drop_finance
+title: Drop the Chancellery
+view-if: chancellor_of_the_exchequer_party = labour_name
+on-arrival: chancellor_of_the_exchequer_party = "Liberal"; chancellor_of_the_exchequer = "Runciman"; leverage += 10;
+tags: drop_mins_1919
+go-to: ministries
+
+@drop_justice
+title: Drop the Attorney General position
+view-if: attorney_general_party = labour_name
+on-arrival: attorney_general_party = "Liberal"; attorney_general = "Hopkinson"; leverage += 10;
+tags: drop_mins_1919
+go-to: ministries
+
+@drop_foreign
+title: Drop the Foreign Ministry.
+view-if: foreign_minister_party = labour_name
+on-arrival: foreign_minister_party = "Liberal"; foreign_minister = "Simon"; leverage += 10;
+tags: drop_mins_1919
+go-to: ministries
+
+@drop_agriculture
+title: Drop the Agriculture Ministry.
+view-if: agriculture_minister_party = labour_name
+on-arrival: agriculture_minister_party = "Liberal"; agriculture_minister = "Rew"; leverage += 5;
+tags: drop_mins_1919
+go-to: ministries
+
