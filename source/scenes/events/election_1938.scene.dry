@@ -315,7 +315,7 @@ unavailable-subtitle: The Liberals did not win a majority.
 on-arrival: prime_minister = "Asquith"; prime_minister_party = "Liberal"; liberals_in_government = 1; foreign_minister_party = "Liberal"; foreign_minister = "Simon"; home_secretary_party = "Liberal"; home_secretary = "Samuel"; attorney_general_party = "Liberal"; attorney_general = "Hopkinson"; labour_minister_party = "Liberal"; labour_minister = "Harris"; secretary_of_state_for_war_party = "Liberal"; secretary_of_state_for_war = "Benn"; health_minister_party = "Liberal"; health_minister = "Addison"; chancellor_of_the_exchequer_party = "Liberal"; chancellor_of_the_exchequer = "Runciman"; agriculture_minister_party = "Liberal"; agriculture_minister = "Rew";
 achievement: majority_party
 
-@lib_lab_coalition 
+@lib_lab_coalition_option 
 title: Open negotiations with the <span style="font-weight: bold; color:#FFBF00;">Liberal Party</span>.
 subtitle: <span style="font-weight: bold; color:#FFBF00">**Liberals**</span> + <span style="font-weight: bold; color:#E4003B;">Labour</span> : ([+ lib_lab_coalition_r +]%). Are we doing this?
 view-if: lib_lab_coalition_r >= 50 and lib_lab_coalition_failed = 0
