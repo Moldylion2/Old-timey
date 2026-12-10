@@ -685,9 +685,7 @@ view-if: attorney_general_party != psi_name
 on-arrival: leverage -= 10; attorney_general_party = labour_name; justice_minister = "Hastings"
 go-to: ministries
 
-Sir Patrick Hastings has been appointed Attorney General
-
-Arturo Vella of the <span style="font-weight: bold; color:#ed2855">[+ psi_name +]</span> has been appointed Public Works Minister.
+Sir Patrick Hastings has been appointed Attorney General.
 
 @foreign
 title: Foreign Ministry
@@ -699,13 +697,15 @@ view-if: foreign_minister_party != labour_name
 on-arrival: leverage -= 10; foreign_minister_party = labour_name; foreign_minister = "MacDonald"
 go-to: ministries
 
+Ramsay MacDonald has been appointed Foreign Minister.
+
 @agriculture
 title: Agricultural Ministry
 subtitle: The Agricultural Ministry dictates our agricultural policy.
 unavailable-subtitle: We do not have enough leverage.
 choose-if: leverage >= 5 
 view-if: agriculture_minister_party != labour_name
-on-arrival: leverage -= 5; agriculture_minister_party = labour_name; agriculture_minister = BuxtonGraziadei"
+on-arrival: leverage -= 5; agriculture_minister_party = labour_name; agriculture_minister = "Buxton"
 go-to: ministries
 tags: mins_1919
 
