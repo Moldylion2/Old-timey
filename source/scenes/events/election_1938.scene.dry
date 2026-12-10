@@ -293,6 +293,7 @@ title: Conservative Minority Government
 subtitle: The Tories choose to stay on as a Minority Government.
 on-arrival: prime_minister = "Baldwin"; prime_minister_party = "Tory"; tories_in_government = 1; in_tories_minority = 1; pro_republic += 5; foreign_minister_party = "Tory"; foreign_minister = "Curzon"; home_secretary_party = "Tory"; home_secretary = "Bridgeman"; attorney_general_party = "Tory"; attorney_general = "Hogg"; labour_minister_party = "Tory"; labour_minister = "Barlow"; secretary_of_state_for_war_party = "Tory"; secretary_of_state_for_war = "Stanley"; health_minister_party = "Tory"; health_minister = "Joynson-Hicks"; chancellor_of_the_exchequer_party = "Tory"; chancellor_of_the_exchequer = "N.Chamberlain"; agriculture_minister_party = "Tory"; agriculture_minister = "Sanders";
 
+The Tories have lost their majority but they refuse to concede. They plan to try to hold on as long as they can.
 
 @conservative_majority_option
 title: It appears the Conservatives have won or lead.
