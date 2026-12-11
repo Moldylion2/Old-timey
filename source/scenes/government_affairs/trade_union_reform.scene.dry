@@ -24,7 +24,7 @@ We have already formulated an economic plan. Now we have to implement it.
 title: Persue the Mond-Turner Talks
 subtitle: Is not guaranteed to succeed. 
 unavailable-subtitle: Unemployment is low enough that the time for the WTB-Plan has passed.
-view-if: mond_turner_progress >= 1 
+view-if: mond_turner_progress = 0 
 on-arrival: mond_turner_progress += 1; workers_labour += 7*(1-dissent); 
 
 
@@ -121,7 +121,6 @@ go-to: nationalize_deficit if budget < nationalize_budget; nationalize_no_defici
 @in_place_of_strife
 title: Implement some restrictions on union activity.
 subtitle: This will anger the TUC.
-view-if: moderate_plan_adopted == 1
 on-arrival: unemployed -= 3 if unemployed >= 8; inflation += 1.5; workers_labour -= 6*(1-dissent); unemployed_labour -= 4*(1-dissent); new_middle_labour += 3*(1-dissent); old_middle_labour += 2*(1-dissent); rural_labour += 2*(1-dissent); moderate_plan_progress += 1; kpd_coalition_dissent += 1; inflation += 1 if unemployed < 10; cpgb_relation -= 5 if in_popular_front or in_left_front; economic_growth += 1.6; pro_republic += 3*(1-dissent);
 achievement: wirtschaftspolitik
 
