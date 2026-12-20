@@ -1,0 +1,28 @@
+title: King Amanullah Comes to Visit 
+subtitle: The Afgan King comes as part of his tour of Europe
+new-page: true
+on-arrival: afgan_support = 1
+tags: event
+view-if: year = 1928 and month >= 3
+max-visits: 1
+face-image: img/bankrun.jpg
+
+= Ahmanullah Khan Comes to Town
+
+As part of his tour of european states seeking closer relations, further trade and the possibility of military and economic aid. King Ahmanullah follows his visit to Germany with a state visit to the UK. Meeting with King George and Queen Mary.
+
+
+
+
+- @cap: Hopefully all goes smoothly.
+
+
+@cap
+
+
+
+- @prove: Prove them wrong
+
+@prove
+on-arrival: 
+
