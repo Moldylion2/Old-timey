@@ -21,7 +21,7 @@ Removing advisors will increase dissent from their faction of the party, while s
 
 @rm_main
 title: Remove advisors.
-tags: center_advisor, left_advisor, reformist_advisor, labor_advisor, neorev_advisor, nonfactional_advisor 
+tags: center_advisor, left_advisor, reformist_advisor, labor_advisor, neorev_advisor, cross_bench_advisor 
 frequency: 1
 
 - #remove_advisor
@@ -247,9 +247,9 @@ go-to: rm_main
 Schumacher has been removed as an advisor. The Neorevisionist faction disapproves.
 
 
-## nonfactional
+## crossbench
 
-# tbh I'm not sure if Baade should be a reformist or nonfactional. same for stampfer. they were vaguely reformist-aligned but had pretty different ideas from the other reformists here. so they're non-factional.
+# tbh I'm not sure if Baade should be a reformist or crossbench. same for stampfer. they were vaguely reformist-aligned but had pretty different ideas from the other reformists here. so they're non-factional.
 
 @remove_baade
 title: Remove Baade
@@ -304,7 +304,7 @@ go-to: advisor_menu
 
 @advisor_menu
 title: Add other advisors.
-tags: center_advisor, left_advisor, reformist_advisor, labor_advisor, neorev_advisor, nonfactional_advisor
+tags: center_advisor, left_advisor, reformist_advisor, labor_advisor, neorev_advisor, cross_bench_advisor
 frequency: 1
 
 
@@ -313,7 +313,7 @@ frequency: 1
 - @reformist: Add Reformists
 - @labor: Add Labor
 - @neorev: Add Neorevisionists
-- @nonfactional: Add non-factional advisors
+- @crossbench: Add non-factional advisors
 - @rm_main: Remove advisors instead.
 - @remove_none: Stop changing advisors.
 
@@ -342,10 +342,10 @@ view-if: neorevisionism > 0 and n_advisors < 3
 
 - #neorev_advisor
 
-@nonfactional
+@crossbench
 view-if: n_advisors < 3
 
-- #nonfactional_advisor
+- #cross_bench_advisor
 
 @add_snowden
 title: Philip Snowden
@@ -626,7 +626,7 @@ tags: neorev_advisor
 
 Julius Leber is now an advisor.
 
-# Nonfactional advisors
+# crossbench advisors
 
 @add_baade
 title: Fritz Baade
@@ -636,7 +636,7 @@ card-image: img/portraits/BaadeFritz.jpg
 view-if: baade_advisor = 0 and n_advisors < 3
 on-arrival: baade_advisor = 1; n_advisors += 1
 go-to: advisor_menu
-tags: nonfactional_advisor
+tags: cross_bench_advisor
 
 Fritz Baade is now an advisor.
 
@@ -649,7 +649,7 @@ card-image: img/portraits/HirschfeldMagnus.jpg
 view-if: hirschfeld_advisor = 0 and n_advisors < 3
 on-arrival: hirschfeld_advisor = 1; n_advisors += 1
 go-to: advisor_menu
-tags: nonfactional_advisor
+tags: cross_bench_advisor
 
 Magnus Hirschfeld is now an advisor.
 
@@ -663,7 +663,7 @@ card-image: img/portraits/RadbruchGustav.jpg
 view-if: radbruch_advisor = 0 and n_advisors < 3
 on-arrival: radbruch_advisor = 1; n_advisors += 1
 go-to: advisor_menu
-tags: nonfactional_advisor
+tags: cross_bench_advisor
 
 Gustav Radbruch is now an advisor.
 
@@ -676,7 +676,7 @@ card-image: img/portraits/StampferFriedrich.jpg
 view-if: stampfer_advisor = 0 and n_advisors < 3
 on-arrival: stampfer_advisor = 1; n_advisors += 1
 go-to: advisor_menu
-tags: nonfactional_advisor
+tags: cross_bench_advisor
 
 Friedrich Stampfer is now an advisor.
 
