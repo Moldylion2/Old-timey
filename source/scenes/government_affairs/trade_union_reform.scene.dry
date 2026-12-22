@@ -9,7 +9,7 @@ card-image: img/portraits/Tom_Shaw.jpg
 
 = trade Union Reform
 
-We have already formulated an economic plan. Now we have to implement it.
+We're certain now that reform of the way unions are organised and operate in society needs reform. But what reform to make is the question. The liberal Magnate Alfred Mond has been suggesting a system of union-business co-operation and compromise in the way labour is organised in the country, suggesting big business concede to unions a legitimised system to collective bargain for better wages and conditions, and in exchange, the unions concede to settle all issues within these courts, and to cease all strike action. Potencially a good compromise? There are others suggesting putting limitations on different kinds of unions being old to 'sympathy strike' together fearing the economic harm another geenral strike could cause. A few different options to choose from. We should pick whichever we think is best and commit to it. 
 
 - @mond_turner
 - @wtb_continuation
@@ -27,13 +27,14 @@ unavailable-subtitle: Unemployment is low enough that the time for the WTB-Plan 
 view-if: mond_turner_progress = 0 
 on-arrival: mond_turner_progress += 1; workers_labour += 7*(1-dissent); 
 
+We approach Mond about his plan for industrial harmony. He sets about facilitating talks between the unions and big business.
 
 @wtb_continuation
 title: Continue the Mond-Turner Talks
 view-if: mond_turner_progress = 1 
 on-arrival: mond_turner_progress += 1; mond_turner_finished = 1
 
-We have shall soon see the conclusion of the talks.
+The talks seem to have been proceeding smoothly, whether they will succeed is to be determinded. But We have shall soon see the conclusion of the talks.
 
 
 
@@ -124,6 +125,7 @@ subtitle: This will anger the TUC.
 on-arrival: unemployed -= 3 if unemployed >= 8; inflation += 1.5; workers_labour -= 6*(1-dissent); unemployed_labour -= 4*(1-dissent); new_middle_labour += 3*(1-dissent); old_middle_labour += 2*(1-dissent); rural_labour += 2*(1-dissent); moderate_plan_progress += 1; kpd_coalition_dissent += 1; inflation += 1 if unemployed < 10; cpgb_relation -= 5 if in_popular_front or in_left_front; economic_growth += 1.6; pro_republic += 3*(1-dissent);
 achievement: wirtschaftspolitik
 
+Maybe restricting the unions is better for the economy in the long terms, this won't go down well with out voters. But sometimes tough decisions have to be made, and maybe they could come to accept we were to right in the end...maybe
 [? if moderate_plan_progress == 1 : We have announced our plans to demand secret ballots on strike action to be considered legal and to criminalise secondary trikes. This won't go down well, but we must weather the storm.  ?]
 
 [? if moderate_plan_progress > 1 : We have implemented our restrictions, hopefully nothing like this happens again. The unions should learn to accept reformist solutions to their issues.  ?]
