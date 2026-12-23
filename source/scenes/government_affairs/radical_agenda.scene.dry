@@ -57,7 +57,7 @@ Taxing land is just the correct thing to do. Deters speculation while also not b
 title: Equalise the voting age for Women
 subtitle: Currently only property owning women 31 and up can vote, we can change that.
 view-if: labour_in_government
-on-arrival: economic_democracy += 1; workers_labour += 7*(1-dissent); 
+on-arrival: economic_democracy += 1; workers_labour += 7*(1-dissent); equal_suffrage = 1
 max-visits: 1
 
 We introduce a bill to equalise the voting age for women and get rid of the property requirement. 
