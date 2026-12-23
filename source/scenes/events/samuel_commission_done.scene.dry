@@ -1,4 +1,4 @@
-title: The Samuel Commission  
+title: The Samuel Commission has Concluded 
 new-page: true
 subtitle: What do they recommend?
 view-if: year = 1926 and (month = 3) and labour_in_government = 0
