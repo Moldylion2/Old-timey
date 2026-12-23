@@ -660,7 +660,7 @@ go-to: main if difficulty >= 0; main.main_easy if difficulty < 0
 
 It is a rocky time for British Workers. After a few years of a post war economic boom, there was was the crash, seeing British industry struggle. Jobs were cut, and those that remained saw wages cut, and work hours increased. Trade Unions are getting more and more agitated, strikes are on the rise. And unemployment is still high. Industrial relations are delicate right now. It might not take much to blow.   
 
-Now, the task of Social Democracy is to prepare for the next election. Unfortunately the Conservatives won a majority in last years election. Though Labour coming in second, means we are now the opposition. Perhaps the next government will have a socialist majority.
+Now, the task of <span style="color: #E4003B;">**Social Democracy**</span> is to prepare for the next election. Unfortunately the <span style="color: #0087DC;">**Conservatives**</span> won a majority in last years election. Though <span style="color: #E4003B;">**Labour**</span> coming in second, means we are now the opposition. Perhaps the next government will have a <span style="color: #E4003B;">**socialist**</span> majority.
 
 
 
