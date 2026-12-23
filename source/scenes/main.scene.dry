@@ -41,7 +41,7 @@ max-cards: 4
 
 [? if year == 1924 and month == 4 : The Danish <span style="color: #E4003B;">**Social Democratic Party**</span> form their first ever minority government under <span style="color: #E4003B;">**Thorvald Stauning**</span>, with <span style="color: #733280;">**liberal**</span> toleration following their election this month. ?]
 
-[? if year == 1924 and month == 10 : The <span style="color: #005293;">**Swedish**</span> #005293 <span style="color: #E4003B;">**Social Democrats**</span> secure 41% of the vote in their general election, allowing <span style="color: #E4003B;">**Hjalmar Branting**</span> to form his third government. ?]
+[? if year == 1924 and month == 10 : The <span style="color: #005293;">**Swedish**</span> <span style="color: #E4003B;">**Social Democrats**</span> secure 41% of the vote in their general election, allowing <span style="color: #E4003B;">**Hjalmar Branting**</span> to form his third government. ?]
 
 [? if year == 1925 and month == 1 : Swedish Prime Minister <span style="color: #E4003B;">**Hjalmar Branting**</span> dies months after catching influenza, which caused inflammation of the lungs and resulted in phlebitis. He will be remembered as the <span style="color: #E4003B;">**socialist**</span> leader who brought his party into power for the few times. He is succeeded by Minister of Commerce and Industry <span style="color: #E4003B;">**Rickard Sandler**</span>. ?]
 
