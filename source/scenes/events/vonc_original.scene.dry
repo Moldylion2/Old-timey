@@ -11,7 +11,7 @@ go-to: vonc_menu
 
 = Vote of No Confidence
 
-The Liberals have called a vote of no confidence against us, as a result of some of our policy actions. If this succeeds, there will be an election in a few months.
+The <span style="color: #FAA61A;">**Liberals**</span> have called a vote of no confidence against us, as a result of some of our policy actions. If this succeeds, there will be an election in a few months.
 
 @vonc_menu
 
@@ -25,7 +25,7 @@ How do we assuage them.
 
 - @austerity: Enact a massive austerity plan.
 - @resources: Maybe grant them a peerage...
-- @support_kpd: Could we get the KPD to abstain?
+- @support_kpd: Could we get the CPGB to abstain?
 - @let_it_happen: Never mind. Let the vote happen.
 
 @austerity
@@ -46,7 +46,7 @@ While not a very socialist thing to do. Granting a liberal a lordship should get
 @support_kpd
 choose-if: cpgb_party_leader = "Campbell"
 on-arrival: tried_supporting_kpd = 1
-unavailable-subtitle: [? if kpd_relation < 50 : The CPGB are not on good terms with us ?] [? if (in_grand_coalition and kpd_r < liberals_r) or (in_weimar_coalition and kpd_r < liberals_r): The Communists don't have enough votes. ?]
+unavailable-subtitle: [? if kpd_relation < 50 : The CPGB are not on good terms with us and have no motion ?] [? if (in_grand_coalition and kpd_r < liberals_r) or (in_weimar_coalition and kpd_r < liberals_r): The Communists don't have enough votes. ?]
 
 If the Communists keep us in power, then we will owe them a big debt. This could lead to broader cooperation in the future, but they will need concessions...
 
