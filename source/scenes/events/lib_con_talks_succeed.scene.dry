@@ -1,0 +1,24 @@
+title: The Liberals agree to Coalition with Tories
+subtitle: The band is back together.
+new-page: true
+on-arrival: lib_con_coalition_maybe = 1
+tags: event
+view-if: lib_con_coalition_maybe = 1; liberals_relation <= 30 or librul_hate_me = 1;
+max-visits: 1
+
+/////Have a crudely drawn meme image of Lloyd George and Austen Chamberlain kissing like that one meme
+
+= The Talks have been Talked!
+
+Yesterday evening Mr Chamberlain and Mr Lloyd George did a joint address to the media announcing their coalition government. The Tories are to take most cabinet positions with the liberals claiming the Home office, attorney general and the foriegn office. But we also saw the unveiling of a new position in the "Deputy Prime Minister" for Mr Lloyd George, though it is unclear how much authority the position is to hold at this time. 
+
+They call a vote of no confidence on the labour government, and without liberal support it falls. With the new coalition promptly taking office.
+
+
+
+- @cap
+
+
+@cap
+title: Hey! No fair....
+on_arrival: prime_minister = "Chamberlain"; prime_minister_party = "Tory"; tories_in_government = 1; liberals_in_government = 1; deputy_prime_minister = 1; deputy_prime_minister = "Lloyd George"; prime_minister_party = "Liberal"; opposition_party = "Labour; foreign_minister_party = "Liberal"; foreign_minister = "Simon"; home_secretary_party = "Liberal"; home_secretary = "Samuel"; ttorney_general_party = "Liberal"; attorney_general = "Hopkinson"; labour_minister_party = "Tory"; labour_minister = "Steel-Maitland"; secretary_of_state_for_war_party = "Tory"; secretary_of_state_for_war = "Worthington-Evans"; health_minister_party = "Tory"; health_minister = "N.Chamberlain"; chancellor_of_the_exchequer_party = "Tory"; chancellor_of_the_exchequer = "Churchill"; agriculture_minister_party = "Tory"; agriculture_minister = "Wood";
