@@ -45,7 +45,7 @@ max-cards: 4
 
 [? if year == 1925 and month == 1 : Swedish Prime Minister <span style="color: #E4003B;">**Hjalmar Branting**</span> dies months after catching influenza, which caused inflammation of the lungs and resulted in phlebitis. He will be remembered as the <span style="color: #E4003B;">**socialist**</span> leader who brought his party into power for the few times. He is succeeded by Minister of Commerce and Industry <span style="color: #E4003B;">**Rickard Sandler**</span>. ?]
 
-[? if year == 1926 and month == 6 : The Swedish <span style="color: #E4003B;">**Soc Dems**</span> under Prime Minister <span style="color: #E4003B;">**Sandler**</span> are ousted following a vote of no confidence after his government refused to deny payment to workers at the Stripa mine who were on strike. Liberal Carl Ekman forms a minority government instead. ?]
+[? if year == 1926 and month == 6 : The Swedish <span style="color: #E4003B;">**Soc Dems**</span> under Prime Minister <span style="color: #E4003B;">**Sandler**</span> are ousted following a vote of no confidence after his government refused to deny payment to workers at the Stripa mine who were on strike. <span style="color: #006AB3;">**Liberal**</span> Carl Ekman forms a minority government instead. ?]
 
 [? if year == 1926 and month == 12 : The Danish <span style="color: #E4003B;">**Soc Dems**</span> lose power in latest election to the conservative <span style="color: #01438E;">**Venstre**</span>. The election called after <span style="color: #E4003B;">**Stauning's**</span> government lost toleration from the <span style="color: #733280;">**social liberals**</span> over proposed plans to subsidise struggling industry, paid for by increasing tax for wealthier citizens. ?] 
 
