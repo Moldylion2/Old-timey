@@ -31,7 +31,7 @@ Sometimes the best move to make is no move. Labour relations in this country are
 title: Persue the Mond-Turner Talks
 subtitle: Is not guaranteed to succeed. 
 unavailable-subtitle: Unemployment is low enough that the time for the WTB-Plan has passed.
-view-if: mond_turner_progress = 0 and mond_turner_plan_adopted = 1;
+view-if: mond_turner_progress = 0 and mond_turner_plan_adopted = 1
 on-arrival: mond_turner_progress += 1; workers_labour += 7*(1-dissent); 
 
 We approach Mond about his plan for industrial harmony. He sets about facilitating talks between the unions and big business.
