@@ -43,9 +43,9 @@ max-cards: 4
 
 [? if year == 1924 and month == 10 : The <span style="color: #005293;">**Swedish**</span> <span style="color: #E4003B;">**Social Democrats**</span> secure 41% of the vote in their general election, allowing <span style="color: #E4003B;">**Hjalmar Branting**</span> to form his third government. ?]
 
-[? if year == 1925 and month == 1 : Swedish Prime Minister <span style="color: #E4003B;">**Hjalmar Branting**</span> dies months after catching influenza, which caused inflammation of the lungs and resulted in phlebitis. He will be remembered as the <span style="color: #E4003B;">**socialist**</span> leader who brought his party into power for the few times. He is succeeded by Minister of Commerce and Industry <span style="color: #E4003B;">**Rickard Sandler**</span>. ?]
+[? if year == 1925 and month == 1 : <span style="color: #005293;">**Swedish**</span> Prime Minister <span style="color: #E4003B;">**Hjalmar Branting**</span> dies months after catching influenza, which caused inflammation of the lungs and resulted in phlebitis. He will be remembered as the <span style="color: #E4003B;">**socialist**</span> leader who brought his party into power for the few times. He is succeeded by Minister of Commerce and Industry <span style="color: #E4003B;">**Rickard Sandler**</span>. ?]
 
-[? if year == 1926 and month == 6 : The Swedish <span style="color: #E4003B;">**Soc Dems**</span> under Prime Minister <span style="color: #E4003B;">**Sandler**</span> are ousted following a vote of no confidence after his government refused to deny payment to workers at the Stripa mine who were on strike. <span style="color: #006AB3;">**Liberal**</span> Carl Ekman forms a minority government instead. ?]
+[? if year == 1926 and month == 6 : The <span style="color: #005293;">**Swedish**</span> <span style="color: #E4003B;">**Soc Dems**</span> under Prime Minister <span style="color: #E4003B;">**Sandler**</span> are ousted following a vote of no confidence after his government refused to deny payment to workers at the Stripa mine who were on strike. <span style="color: #006AB3;">**Liberal**</span> Carl Ekman forms a minority government instead. ?]
 
 [? if year == 1926 and month == 12 : The Danish <span style="color: #E4003B;">**Soc Dems**</span> lose power in latest election to the conservative <span style="color: #01438E;">**Venstre**</span>. The election called after <span style="color: #E4003B;">**Stauning's**</span> government lost toleration from the <span style="color: #733280;">**social liberals**</span> over proposed plans to subsidise struggling industry, paid for by increasing tax for wealthier citizens. ?] 
 
@@ -57,7 +57,7 @@ max-cards: 4
 
 [? if year == 1928 and month == 2 : The Norwegian <span style="color: #E4003B;">**Labour Party**</span> fall from power after only 18 days following a vote of no confidence after Prime Minister <span style="color: #E4003B;">**Hornsrud**</span> refused to authorise a guarantee fund for struggling banks. Another one down... ?]
 
-[? if year == 1928 and month == 6 : The German <span style="color: #E4003B;">**Social Democrats**</span> form their second ever government under Chancellor <span style="color: #E4003B;">**Hermann Müller**</span>, after almost 5 years in opposition and almost 10 years without leading. The German Left are back in control! And with the economy in much better shape, they could really make something with this. ?]
+[? if year == 1928 and month == 6 : The <span style="color: #4D5D53;">**German**</span> <span style="color: #E4003B;">**Social Democrats**</span> form their second ever government under Chancellor <span style="color: #E4003B;">**Hermann Müller**</span>, after almost 5 years in opposition and almost 10 years without leading. The German Left are back in control! And with the economy in much better shape, they could really make something with this. ?]
 
 - @party
 - @govt
