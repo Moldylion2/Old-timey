@@ -1,7 +1,7 @@
 title: Chamberlain Opens Talks with Lloyd George
 subtitle: The Tory leader hopes to rekindle the alliance with the former Prime Minister
 new-page: true
-on-arrival: lib_con coalition_maybe = 1
+on-arrival: lib_con_coalition_maybe = 1
 tags: event
 view-if: tories_party_leader = "Chamberlain"
 max-visits: 1
