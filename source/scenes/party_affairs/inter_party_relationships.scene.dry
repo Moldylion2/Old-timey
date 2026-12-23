@@ -23,11 +23,7 @@ Labour cannot govern by itself yet. Because we do not have an electoral majority
 subtitle: -1 resources
 choose-if: resources >= 1
 unavailable-subtitle: Not enough resources.
-on-arrival: resources -= 1; kpd_inter_party_seen += 1
-go-to: kpd_blutmai if blutmai = 1; kpd_1 if blutmai = 0 and kpd_coalition_success = 0 and (cpgb_relation < 40 or cpgb_rectified_history = 1); cpgb_rectification_of_history if cpgb_relation >= 40 and cpgb_rectified_history = 0; kpd_2 if kpd_coalition_success = 1 and cpgb_rectified_history = 1
-
-@kpd_1
-on-arrival: cpgb_relation += 6*(1 - dissent); communist_coalition += 1 if kpd_inter_party_seen <= 1; reformist_dissent += 2; tories_relation -= 2; dvp_relation -= 3
+on-arrival: resources -= 1; on-arrival: cpgb_relation += 6*(1 - dissent); communist_coalition += 1 if kpd_inter_party_seen <= 1; reformist_dissent += 2; tories_relation -= 2; dvp_relation -= 3
 
 The communists are suspicious of our overtures, especially the Leninist leadership, who persist in calling us "social fascists". However, they have no electoral motion.
 
