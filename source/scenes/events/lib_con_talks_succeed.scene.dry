@@ -3,7 +3,7 @@ subtitle: The band is back together.
 new-page: true
 on-arrival: lib_con_coalition_maybe = 1
 tags: event
-view-if: lib_con_coalition_maybe = 1; liberals_relation <= 30 or librul_hate_me = 1
+view-if: lib_con_coalition_maybe = 1; liberals_relation <= 30 and librul_hate_me = 1
 max-visits: 1
 
 /////Have a crudely drawn meme image of Lloyd George and Austen Chamberlain kissing like that one meme
