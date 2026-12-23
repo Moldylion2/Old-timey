@@ -14,7 +14,7 @@ max-cards: 3
 
 #Here, the main deck will be displayed. Clicking on the deck draws a card into your hand. Clicking on a card activates that card.
 
-[? if year = 1923 and month = 10 : Prime Minister Baldwin calls on the king to dissolve parliament. The next elections are slated for December of this year. ?]
+[? if year = 1923 and month = 10 : Prime Minister <span style="color: #0087DC;">**Baldwin**</span> calls on the king to dissolve parliament. The next elections are slated for December of this year. ?]
 
 - @party
 - @govt
