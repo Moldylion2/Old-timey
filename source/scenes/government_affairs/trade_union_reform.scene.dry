@@ -21,8 +21,8 @@ We're certain now that reform of the way unions are organised and operate in soc
 - @easy_discard
 - @cancel_advisor_action
 
-status_quo
-Decide everything is good as they are
+@status_quo
+title: Decide everything is good as they are
 view-if: status_quo_plan_adopted = 1
 
 Sometimes the best move to make is no move. Labour relations in this country are perfectly fine. The General Strike was a fluke.
