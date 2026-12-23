@@ -51,7 +51,7 @@ max-cards: 4
 
 [? if year == 1926 and month == 12 : The Finnish <span style="color: #E4003B;">**Social Democratic Party**</span> form their first ever government under <span style="color: #E4003B;">**Väinö Tanner**</span> following the defeat of Kyösti Kallio's <span style="color: #74C365;">**Agrarian**</span> minority government in a confidence vote. Almost a decade after the civil war, a <span style="color: #E4003B;">**socialist**</span> government has taken power, some fear the end is near. But <span style="color: #E4003B;">**Tanner**</span> promises a pragmatic government. ?]
 
-[? if year == 1927 and month == 12 : <span style="color: #E4003B;">**Väinö Tanner's Soc Dem**</span> government in Finland is ousted after his budget for next year was rejected. Rip. He did survive the 1927 election though, for about 6 months. Its something! ?]
+[? if year == 1927 and month == 12 : Väinö Tanner's <span style="color: #E4003B;">**Soc Dem**</span> government in Finland is ousted after his budget for next year was rejected. Rip. He did survive the 1927 election though, for about 6 months. Its something! ?]
 
 [? if year == 1928 and month == 1 : The Norwegian <span style="color: #E4003B;">**Labour Party**</span> form their first government under Prime Minister <span style="color: #E4003B;">**Christopher Hornsrud**</span> following the successful no confidence vote on Ivar Lykke's <span style="color: #0065F1;">**Høyre**</span> party. Norwegians are already calling it "Arbeiderregjeringen" or 'The Workers' Cabinet' ?]
 
