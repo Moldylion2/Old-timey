@@ -39,7 +39,7 @@ max-cards: 4
 
 [? if year == 1923 and month == 10 : Prime Minister <span style="color: #0087DC;">**Baldwin**</span> calls on the king to dissolve parliament. The next elections are slated for December of this year. ?]
 
-[? if year == 1924 and month == 4 : The Danish <span style="color: #E4003B;">**Social Democratic Party**</span> form their first ever minority government under <span style="color: #E4003B;">**Thorvald Stauning**</span>, with liberal toleration following their election this month. ?]
+[? if year == 1924 and month == 4 : The Danish <span style="color: #E4003B;">**Social Democratic Party**</span> form their first ever minority government under <span style="color: #E4003B;">**Thorvald Stauning**</span>, with <span style="color: #733280;">**liberal**</span> toleration following their election this month. ?]
 
 [? if year == 1924 and month == 10 : The <span style="color: #005293;">**Swedish**</span> #005293 <span style="color: #E4003B;">**Social Democrats**</span> secure 41% of the vote in their general election, allowing <span style="color: #E4003B;">**Hjalmar Branting**</span> to form his third government. ?]
 
@@ -47,13 +47,13 @@ max-cards: 4
 
 [? if year == 1926 and month == 6 : The Swedish <span style="color: #E4003B;">**Soc Dems**</span> under Prime Minister <span style="color: #E4003B;">**Sandler**</span> are ousted following a vote of no confidence after his government refused to deny payment to workers at the Stripa mine who were on strike. Liberal Carl Ekman forms a minority government instead. ?]
 
-[? if year == 1926 and month == 12 : The Danish <span style="color: #E4003B;">**Soc Dems**</span> lose power in latest election to the conservative Venstre. The election called after <span style="color: #E4003B;">**Stauning's**</span> government lost toleration from the social liberals over proposed plans to subsidise struggling industry, paid for by increasing tax for wealthier citizens. ?] 
+[? if year == 1926 and month == 12 : The Danish <span style="color: #E4003B;">**Soc Dems**</span> lose power in latest election to the conservative <span style="color: #01438E;">**Venstre**</span>. The election called after <span style="color: #E4003B;">**Stauning's**</span> government lost toleration from the <span style="color: #733280;">**social liberals**</span> over proposed plans to subsidise struggling industry, paid for by increasing tax for wealthier citizens. ?] 
 
-[? if year == 1926 and month == 12 : The Finnish <span style="color: #E4003B;">**Social Democratic Party**</span> form their first ever government under <span style="color: #E4003B;">**Väinö Tanner**</span> following the defeat of Kyösti Kallio's Agrarian minority government in a confidence vote. Almost a decade after the civil war, a <span style="color: #E4003B;">**socialist**</span> government has taken power, some fear the end is near. But <span style="color: #E4003B;">**Tanner**</span> promises a pragmatic government. ?]
+[? if year == 1926 and month == 12 : The Finnish <span style="color: #E4003B;">**Social Democratic Party**</span> form their first ever government under <span style="color: #E4003B;">**Väinö Tanner**</span> following the defeat of Kyösti Kallio's <span style="color: #74C365;">**Agrarian**</span> minority government in a confidence vote. Almost a decade after the civil war, a <span style="color: #E4003B;">**socialist**</span> government has taken power, some fear the end is near. But <span style="color: #E4003B;">**Tanner**</span> promises a pragmatic government. ?]
 
 [? if year == 1927 and month == 12 : <span style="color: #E4003B;">**Väinö Tanner's Soc Dem**</span> government in Finland is ousted after his budget for next year was rejected. Rip. He did survive the 1927 election though, for about 6 months. Its something! ?]
 
-[? if year == 1928 and month == 1 : The Norwegian <span style="color: #E4003B;">**Labour Party**</span> form their first government under Prime Minister <span style="color: #E4003B;">**Christopher Hornsrud**</span> following the successful no confidence vote on Ivar Lykke's Høyre party. Norwegians are already calling it "Arbeiderregjeringen" or 'The Workers' Cabinet' ?]
+[? if year == 1928 and month == 1 : The Norwegian <span style="color: #E4003B;">**Labour Party**</span> form their first government under Prime Minister <span style="color: #E4003B;">**Christopher Hornsrud**</span> following the successful no confidence vote on Ivar Lykke's <span style="color: #0065F1;">**Høyre**</span> party. Norwegians are already calling it "Arbeiderregjeringen" or 'The Workers' Cabinet' ?]
 
 [? if year == 1928 and month == 2 : The Norwegian <span style="color: #E4003B;">**Labour Party**</span> fall from power after only 18 days following a vote of no confidence after Prime Minister <span style="color: #E4003B;">**Hornsrud**</span> refused to authorise a guarantee fund for struggling banks. Another one down... ?]
 
