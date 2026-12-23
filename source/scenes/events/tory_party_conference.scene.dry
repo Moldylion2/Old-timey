@@ -1,6 +1,6 @@
 title: Conservative Party Conference
-subtitle: The Conservative Party chooses their new leader...
-view-if: labour_in_government and general_strike_over and tories_party_leader = "Baldwin"
+subtitle: Baldwin's slipping from the greasy pole.
+view-if: labour_in_government and strike_done = 1
 max-visits: 1
 tags: event
 new-page: true
@@ -8,27 +8,20 @@ new-page: true
 = Conservative Party Conference
 
 
-Following his failire to get the party re-elected following his disasterous snap election Stanley Baldwin is pressured to resign. Senior members of the party have convened a meeting to discuss the future leadership of the party.
+Following Labour's unexpected win and hold on government after his disasterous snap election, Stanley Baldwin is pressured to resign as Tory Party Leader. Senior members of the party have convened a meeting to discuss the future of the party.
 
-The consensus candidate for a successor is Austen Chamberlain, the elder statesman on the right wing who was theorised to be Bonar Law's orginal planned successor. On the other hand, Maybe Baldwin could be given another chance to try to win, he has managed to unite the different factions behind him thus far.
+The consensus candidate for a successor is Austen Chamberlain, the elder statesman seen as a middle ground figure who can unite the party behind him and who was theorised to be Bonar Law's orginal planned successor. On the other hand, Baldwin isn't about to surrender. He makes the case that the party can win again and that they should hold on at least until the next election as proof.
+
+Who will the party choose?
 
 - @kaas: The Tories choose Austen Chamberlain to be the party leader.
-- @joos: What about Mond?
 - @joos_campaign: Pull some strings to help Baldwin keep control.
 
 
 @kaas
 on-arrival: tories_party_leader = "Chamberlain"; elation -= 5
 
-Austen Chamberlain is now Tory party leader. This represents a turn away from the modern one nation conservatism of Baldwin towards a more old school traditional conservatism.  
-
-@joos
-unavailable-subtitle: Our relations are not good enough.
-subtitle: Alfred Mond could be the dark horse.
-choose-if: elation >= 70
-on-arrival: tories_party_leader = "Mond"; catholics_labour += 5; workers_tories += 3
-
-Following Mr Mond's successes at brokering the industrial peace amid the general strike. He could help us to win the support of the working men and women. He may have only only recently crossed the floor, but so has Mr Churchill, and he has his supporters.
+Austen Chamberlain is now Tory party leader. This represents a turn away from the modern one nation conservatism of Baldwin towards a more liberal unionism. He immediately starts signalling openness to a national coalition with the liberals. Under his leadership. He would support bringing them back into government. We should be careful.
 
 @joos_campaign
 choose-if: elation >= 62 and resources >= 1 
@@ -37,4 +30,4 @@ unavailable-subtitle: [? if elation <= 62 : Our relations are not good enough. ?
 subtitle: -1 resource. We love you Baldwin!
 on-arrival: resources -= 1; tories_party_leader = "Baldwin"; catholics_labour += 5; workers_tories += 3
 
-By utilising some back alley connections in parliament, we are able to pull some strings and help Baldwin keep hold of the leadership.
+By utilising some back alley connections in parliament, we are able to pull some strings and help Baldwin keep hold of the leadership. Yay!
