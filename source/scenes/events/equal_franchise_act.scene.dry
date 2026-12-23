@@ -9,14 +9,16 @@ tags: event
 
 = Equal Franchise Act 
 
-[? if labour_in_government == 1: The Labour Government has now officially passed the "Equal Franchise Act". The bill that equalises the age of suffrage for Women within the United Kingdom with men. The Liberals voted along with us, along with most of the Tories. But the gesture is hollow, they voted now but where was this in 1918 when univseral suffrage for men was granted? ?]  following the naming convention of the   [? if tories_in_government == 1: The other day the Conservative government passed the "Representation of the People (Equal Franchise) Act" to equalise the voting age for women in Britain from 31 down to 21, the same that it is for men. As well as getting rid of the requirement for those women to own property, which the universal suffrage bill for men did a decade ago. ?]
+[? if labour_in_government == 1: The <span style="color: #E4003B;">**Labour**</span> Government has now officially passed the "Equal Franchise Act". The bill that equalises the age of suffrage for Women within the United Kingdom with men. The Liberals voted along with us, along with most of the Tories. But the gesture is hollow, they voted now but where was this in 1918 when univseral suffrage for men was granted? ?]  following the naming convention of the   [? if tories_in_government == 1: The other day the Conservative government passed the "Representation of the People (Equal Franchise) Act" to equalise the voting age for women in Britain from 31 down to 21, the same that it is for men. As well as getting rid of the requirement for those women to own property, which the universal suffrage bill for men did a decade ago. ?]
 
-[? if labour_in_government == 1: Its clear now for all to see that Labour is the party of equality and true social justice! ?]   [? if tories_in_government == 1: Some outlets in the press have focused on how <span style="color: #E4003B;">**Labour**</span> could have passed such a bill when they were preiviously in power, but chose not to? Were they afraid it would benefit their opposition, and held back the doors of progress for their own political gain? Regardless, the passing of this bill gives young women the chance to vote in the next election. Who will win their votes, is to be determined. ?]
+[? if labour_in_government == 1: Its clear now for all to see that <span style="color: #E4003B;">**Labour**</span> is the party of equality and true social justice! ?]   [? if tories_in_government == 1: Some outlets in the press have focused on how <span style="color: #E4003B;">**Labour**</span> could have passed such a bill when they were preiviously in power, but chose not to? Were they afraid it would benefit their opposition, and held back the doors of progress for their own political gain? Regardless, the passing of this bill gives young women the chance to vote in the next election. Who will win their votes, is to be determined. ?]
 
 
 - @step_forward
 
 @step_forward
-title: [? if labour_in_government == 1: More votes for Labour! ?] [? if tories_in_government == 1: Hopefully its for Labour. ?]
+title: W Women
 on-arrival: unemployed_tories += 3; workers_labour += 2; new_middle_tories += 2; old_middle_tories += 2; rural_tories += 2;
+
+[? if labour_in_government == 1: More votes for Labour! ?] [? if tories_in_government == 1: Hopefully more votes for Labour. ?]
 
