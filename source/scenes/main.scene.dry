@@ -37,11 +37,11 @@ max-cards: 4
 
 #Here, the main deck will be displayed. Clicking on the deck draws a card into your hand. Clicking on a card activates that card.
 
-[? if year == 1923 and month == 10 : Prime Minister Baldwin calls on the king to dissolve parliament. The next elections are slated for December of this year. ?]
+[? if year == 1923 and month == 10 : Prime Minister <span style="color: #0087DC;">**Baldwin**</span> calls on the king to dissolve parliament. The next elections are slated for December of this year. ?]
 
 [? if year == 1924 and month == 4 : The Danish <span style="color: #E4003B;">**Social Democratic Party**</span> form their first ever minority government under <span style="color: #E4003B;">**Thorvald Stauning**</span>, with liberal toleration following their election this month. ?]
 
-[? if year == 1924 and month == 10 : The Swedish <span style="color: #E4003B;">**Social Democrats**</span> secure 41% of the vote in their general election, allowing <span style="color: #E4003B;">**Hjalmar Branting**</span> to form his third government. ?]
+[? if year == 1924 and month == 10 : The <span style="color: #005293;">**Swedish**</span> #005293 <span style="color: #E4003B;">**Social Democrats**</span> secure 41% of the vote in their general election, allowing <span style="color: #E4003B;">**Hjalmar Branting**</span> to form his third government. ?]
 
 [? if year == 1925 and month == 1 : Swedish Prime Minister <span style="color: #E4003B;">**Hjalmar Branting**</span> dies months after catching influenza, which caused inflammation of the lungs and resulted in phlebitis. He will be remembered as the <span style="color: #E4003B;">**socialist**</span> leader who brought his party into power for the few times. He is succeeded by Minister of Commerce and Industry <span style="color: #E4003B;">**Rickard Sandler**</span>. ?]
 
