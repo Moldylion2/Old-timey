@@ -36,7 +36,7 @@ on-arrival: coalition_dissent -= 1;
 
 While not a very socialist thing to do. Granting a liberal a lordship should get them off our back... for now
 
-@liberal_minority: Tolerate Liberal Minority
+@liberal_minority
 subtitle: The Liberals agree to keep the tories out if we instead tolerate them.
 on-arrival: prime_minister = "Asquith"; prime_minister_party = "Liberal"; liberals_in_government = 1; foreign_minister_party = "Liberal"; foreign_minister = "Simon"; home_secretary_party = "Liberal"; home_secretary = "Samuel"; attorney_general_party = "Liberal"; attorney_general = "Hopkinson"; labour_minister_party = "Liberal"; labour_minister = "Harris"; secretary_of_state_for_war_party = "Liberal"; secretary_of_state_for_war = "Benn"; health_minister_party = "Liberal"; health_minister = "Addison"; chancellor_of_the_exchequer_party = "Liberal"; chancellor_of_the_exchequer = "Runciman"; agriculture_minister_party = "Liberal"; agriculture_minister = "Rew";
 
