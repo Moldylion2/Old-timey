@@ -223,12 +223,12 @@ Albert Einstein, possibly the most famous scientist in the world, has been elect
 
 
 @spd_victorious
-title: SPD still in government
-view-if: spd_in_government == 1 and chancellor_party == "SPD" and total_defeat == 0 and long_war == 0
+title: Labour still in government
+view-if: labour_in_government == 1 and prime_minister_party == "labour" and total_defeat == 0 and long_war == 0
 tags: endings
 go-to: eg_menu
 
-The SPD is still in government, under Chancellor [+ chancellor +]. Given the circumstances, this is a substantial accomplishment.
+Labour is still in government, under Prime Minister [+ prime_minister +]. Given the circumstances, this is a substantial accomplishment.
 
 @communist_victory
 title: Communist victory
