@@ -1,15 +1,15 @@
-title: Labor Affairs
+title: Strike Resolution
 new-page: true
 is-card: true
 tags: govt_affairs, cabinet
 on-arrival: labor_affairs_timer = 6; month_actions += 1; labor_affairs_seen = 1
 view-if: labour_in_government = 1 and labour_minister_party = "Labour" and labour_affairs_timer = 0 and strike_term_seen = 0
 card-image: img/portraits/Tom_Shaw.jpg
-#subtitle: Addressing labour unrest and strikes.
+#subtitle: Addressing Union unrest and strikes.
 
 = Labour Affairs
 
-The UK is aflame with strike action. Just the other day, another employer has started a lockout to force the workers to take more cuts to wages and work conditions. There is a need for the Labour Ministry to arbitrate in conflicts between employers and workers.
+The UK is aflame with strike action. Just the other day, another employer started a lockout to force their workers to take more cuts to wages and work conditions. There's a need for the government to step in and negotiate a way for it to end.
 
 - @support_labour: Support labour in their demands.
 - @support_employers: Support the employers in their demands.
@@ -21,7 +21,7 @@ The UK is aflame with strike action. Just the other day, another employer has st
 subtitle: Popular among the workers, this will piss off the more 'bourgeois' elements.
 on-arrival: labor_strength += 5; labor_dissent -= 5; left_dissent -= 5; workers_labour += 6*(1-dissent); coalition_dissent += 1; dvp_relation -= 4; capital_strike_progress += 1 if dvp_relation <= 30; capital_strike_progress += 1 if unemployed > 15; capital_strike_progress += 1 if unemployed > 24; labor_goal_completed += 1; inflation += 0.1; pro_labor += 1; strike_term_seen += 1; economic_growth -= 0.1; 
 
-Supporting Unions is always popular among the Labour base, though the liberals wish we compromised and the tories denounce us as union controlled.
+Supporting Unions is always popular among the Labour base, though the Liberals wish we compromised and the Tories denounce us as union controlled.
 
 @support_employers
 subtitle: Popular among big business and their shills, though not so much among the workers.
