@@ -309,11 +309,11 @@ frequency: 1
 
 
 - @centrist: Add Centrists
-- @left: Add Leftists
-- @reformist: Add Reformists
-- @labor: Add Labor
+- @left: Add Labour Left
+- @reformist: Add Labour Right
+- @labor: Add Trade Unionists
 - @neorev: Add Neorevisionists
-- @nonfactional: Add non-factional advisors
+- @nonfactional: Add Cross-Bench advisors
 - @rm_main: Remove advisors instead.
 - @remove_none: Stop changing advisors.
 
