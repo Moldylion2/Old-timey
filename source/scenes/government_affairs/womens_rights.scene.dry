@@ -2,7 +2,7 @@ title: Women's Rights
 new-page: true
 is-card: true
 tags: govt_affairs, cabinet
-view-if: labour_in_government = 1 and womens_rights_timer = 0 and prime_minister_party == "Labour"
+view-if: labour_in_government == 1 and womens_rights_timer = 0 and prime_minister_party == "Labour"
 on-arrival: womens_rights_timer += 10; month_actions += 1
 card-image: img/portraits/PfülfAntonie.jpg
 frequency: 50
@@ -33,7 +33,7 @@ max-visits: 3
 @equalise_women_vote
 title: Equalise the voting age for Women
 subtitle: Currently only property owning women 31 and up can vote, we can change that.
-view-if: labour_in_government = 1
+view-if: labour_in_government == 1
 on-arrival: economic_democracy += 1; workers_labour += 7*(1-dissent); equal_suffrage = 1
 max-visits: 1
 
@@ -45,7 +45,7 @@ subtitle: Change family and inheritance law to treat women more equally.
 on-arrival: family_law += 1; womens_rights += 1; new_middle_labour += 2*(1-dissent); workers_labour += 3*(1-dissent); old_middle_labour -= 2; rural_labour -= 2; catholics_labour -= 4; coalition_dissent += 1; z_relation -= 4;
 max-visits: 2
 
-[? family_law >= 1 : We introduce "The Summary Jurisdiction (Separation and Maintenance) Bill" to allow a wife to longer need to leave her husband before applying for a separation order, we also pass a bill to allow female lords to sit and vote in the House of Lords ?] [? family_law >= 2 : We introduce a bill to allow daughters to inherit property on the same ground as sons, another one to allow a bastard to become legitimate again upon the marriage of their parents. and finally equalise women's right to divorce to mens and also make divorce more accessible in general to those who want it.These policies aim to ensure that women have equal rights within a marriage. ?]
+[? if family_law >= 1 : We introduce "The Summary Jurisdiction (Separation and Maintenance) Bill" to allow a wife to longer need to leave her husband before applying for a separation order, we also pass a bill to allow female lords to sit and vote in the House of Lords ?] [? if family_law >= 2 : We introduce a bill to allow daughters to inherit property on the same ground as sons, another one to allow a bastard to become legitimate again upon the marriage of their parents. and finally equalise women's right to divorce to mens and also make divorce more accessible in general to those who want it.These policies aim to ensure that women have equal rights within a marriage. ?]
 
 
 @welfare
