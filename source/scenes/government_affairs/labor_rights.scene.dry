@@ -28,7 +28,7 @@ With control of the Labour Ministry, we can set national standards for labour. O
 - @cancel_advisor_action
 
 @working_hours
-view-if: working_hours < 2; in_labour_majority = 1
+view-if: working_hours < 2 and in_labour_majority = 1
 unavailable-subtitle: Without a Parliamentary Majority, the bill will surely die in the Commons.
 on-arrival: working_hours += 1; labor_dissent -= 8; left_dissent -= 5; labor_strength += 5; workers_labour += 7*(1-dissent); dvp_relation -= 4; coalition_dissent += 1; capital_strike_progress += 1 if dvp_relation <= 30; labor_goal_completed = 1; inflation += 0.1; economic_growth -= 0.1
 
@@ -37,7 +37,7 @@ We believe the time is appropriate to introduce a law to mandate an 8 hour work 
 We pass the 'Hours Of Industrial Employment Bill.' Big Business and their political stooges are very unhappy.
 
 @shorten_hours
-view-if: working_hours >= 2 and black_thursday_seen = 1
+view-if: working_hours >= 2 and in_labour_majority = 1
 subtitle: Lets do what the Germans couldn't!
 unavailable-subtitle: Without a Parliamentary Majority, the bill will surely die in the Commons.
 on-arrival: working_hours += 1; labor_dissent -= 8; left_dissent -= 5; labor_strength += 5; workers_labour += 7*(1-dissent); dvp_relation -= 4; coalition_dissent += 1; capital_strike_progress += 1; labor_goal_completed = 1; unemployed -= 0.3; economic_growth -= 0.2;
