@@ -33,7 +33,7 @@ max-visits: 3
 @equalise_women_vote
 title: Equalise the voting age for Women
 subtitle: Currently only property owning women 31 and up can vote, we can change that.
-view-if: labour_in_government
+view-if: labour_in_government = 1
 on-arrival: economic_democracy += 1; workers_labour += 7*(1-dissent); equal_suffrage = 1
 max-visits: 1
 
