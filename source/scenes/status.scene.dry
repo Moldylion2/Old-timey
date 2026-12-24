@@ -211,7 +211,7 @@ if (Q.sa_strength) {
 
 = Trade Unions
 
-{!<span class="tooltip-text" title="The Trade Union Congress is the beating heart of the Trade Union movement in the UK. While not centralisised it represents the masses of unions across the country">TUC</span>!} Strength: [+ rb_strength_2 +] thousand
+{!<span class="tooltip-text" title="The Trade Union Congress is the beating heart of the Trade Union movement in the UK. While not centralised it represents the masses of unions across the country">TUC</span>!} Strength: [+ rb_strength_2 +] thousand
  
 TUC Militarization: [+ rb_militancy : militancy +]
 
@@ -222,6 +222,44 @@ British Military: [+ reichswehr_strength +] thousand troops.
 Military Loyalty: [+ reichswehr_loyalty : loyalty +]
 
 [? if labour_in_government : Home Office loyalty: [+ home_secretary_loyalty : loyalty +] ?]
+
+@policy
+
+= Institutional
+
+House of Lords:
+
+Welsh Parliament:
+
+Scottish Parliament:
+
+Electoral System:
+
+= Trade Unionism
+
+Mass Picketing:
+
+Sympathy Strikes:
+
+Collective Bargaining:
+
+= Wealth and Monopoly
+
+Capital Levy:
+
+Land Value Tax:
+
+Mining Sector:
+
+Energy Sector:
+
+Railway Sector:
+
+= Women's Rights
+
+Voting age for Women:
+
+Equal Pay:
 
 @polls
 on-arrival: {!
