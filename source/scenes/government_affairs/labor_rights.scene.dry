@@ -50,7 +50,9 @@ We amend our previous work hours bill to offically create... The 40 Hour Work We
 @safety
 on-arrival: workers_safety += 1; labor_dissent -= 5; labor_strength += 2; workers_labour += 5*(1-dissent); capital_strike_progress += 1 if workers_safety >= 3
 
-The Labour Ministry works to develop and enforce better safety regulations. A safer workplace for all! [? if workers_safety >= 3 : Some Businesses have started whinging that our focus on safety is overbearing and interfering with the economy. We inform the Inspectorate to give those workplaces a surprise visit. ?]
+The Labour Ministry works to develop and enforce better safety regulations. A safer workplace for all! 
+
+[? if workers_safety >= 3 : Some Businesses have started whinging that our focus on safety is overbearing and interfering with the economy. We inform the Inspectorate to give those workplaces a surprise visit. ?]
 
 @unemployment_insurance
 view-if: unemployed >= unemployment_insurance_threshold + 4
