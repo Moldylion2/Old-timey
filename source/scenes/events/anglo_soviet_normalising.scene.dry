@@ -18,5 +18,5 @@ Within a few weeks of taking office. The <span style="color: #E4003B;">**Labour*
 title: This is just the pragmatic thing to do.
 on-arrival: unemployed_labour += 3; workers_labour += 1; new_middle_labour -= 5; old_middle_labour -= 5; rural_labour -= 4;
 
-Russia is resource rich and it is ridiculous to not engage in further trade with them, regardless of their government ideology.
+<span style="color: #700000;">**Russia**</span> is resource rich and it is ridiculous to not engage in further trade with them, regardless of their government ideology.
 
