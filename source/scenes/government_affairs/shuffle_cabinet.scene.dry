@@ -1,0 +1,64 @@
+title: Shuffle Cabinet
+new-page: true
+is-card: true
+tags: govt_affairs, cabinet
+on-arrival: shuffle_cabinet_timer = 6;
+view-if: labour_in_government == 1 and shuffle_cabinet_timer == 0 and prime_minister_party = "Labour" and lib_lab_coalition = 1
+card-image: img/muller_cabinet.jpg
+
+Do we wish to shuffle our cabinet? It might annoy the Liberals.
+
+Current cabinet:
+
+Labour: 
+
+[? if labour_minister_party == "Labour": <span style="color: #E3000F;">[+ labour_minister_party +]</span> ?]
+[? if labour_minister_party == "Liberal": <span style="color: #DCCA4A;">[+ labour_minister_party +]</span> ?]
+[? if labour_minister_party == "Tory": <span style="color: #0087DC;">[+ z_party_name +]</span> ?]
+
+
+
+Home Office: 
+[? if home_secretary_party == "Labour": <span style="color: #E3000F;">[+ home_secretary_party +]</span> ?]
+[? if home_secretary_party == "Liberal": <span style="color: #DCCA4A;">[+ home_secretary_party +]</span> ?]
+[? if home_secretary_party == "Tory": <span style="color: #0087DC;">[+ z_party_name +]</span> ?]
+
+
+Chancellor of the Exchequer: 
+[? if chancellor_of_the_exchequer_party == "Labour": <span style="color: #E3000F;">[+ chancellor_of_the_exchequer_party +]</span> ?]
+[? if chancellor_of_the_exchequer_party == "Liberal": <span style="color: #DCCA4A;">[+ chancellor_of_the_exchequer_party +]</span> ?]
+[? if chancellor_of_the_exchequer_party == "Tory": <span style="color: #0087DC;">[+ z_party_name +]</span> ?]
+
+Health: 
+[? if health_minister_party == "Labour": <span style="color: #E3000F;">[+ health_minister_party +]</span> ?]
+[? if health_minister_party == "Liberal": <span style="color: #DCCA4A;">[+ health_minister_party +]</span> ?]
+[? if health_minister_party == "Tory": <span style="color: #0087DC;">[+ z_party_name +]</span> ?]
+
+Attorney General: 
+[? if attorney_general_party == "Labour": <span style="color: #E3000F;">[+ attorney_general_party +]</span> ?]
+[? if attorney_general_party == "Liberal": <span style="color: #DCCA4A;">[+ attorney_general_party +]</span> ?]
+[? if attorney_general_party == "Tory": <span style="color: #0087DC;">[+ z_party_name +]</span> ?]
+
+Foreign: 
+[? if foreign_minister_party == "Labour": <span style="color: #E3000F;">[+ foreign_minister_party +]</span> ?]
+[? if foreign_minister_party == "Liberal": <span style="color: #DCCA4A;">[+ foreign_minister_party +]</span> ?]
+[? if foreign_minister_party == "Tory": <span style="color: #0087DC;">[+ z_party_name +]</span> ?]
+
+War Office: 
+[? if secretary_of_state_for_war_party == "Labour": <span style="color: #E3000F;">[+ secretary_of_state_for_war_party +]</span> ?]
+[? if secretary_of_state_for_war_party == "Liberal": <span style="color: #DCCA4A;">[+ secretary_of_state_for_war_party +]</span> ?]
+[? if secretary_of_state_for_war_party == "Tory": <span style="color: #0087DC;">[+ z_party_name +]</span> ?]
+
+Agriculture: 
+[? if agriculture_minister_party == "Labour": <span style="color: #E3000F;">[+ agriculture_minister_party +]</span> ?]
+[? if agriculture_minister_party == "Liberal": <span style="color: #DCCA4A;">[+ agriculture_minister_party +]</span> ?]
+[? if agriculture_minister_party == "Tory": <span style="color: #0087DC;">[+ z_party_name +]</span> ?]
+
+- @shuffle: Yes, do it.
+- @root: No, there is no need.
+- @easy_discard
+- @cancel_advisor_action
+
+@shuffle
+on-arrival: coalition_dissent += 1; month_actions += 1
+go-to: election_1928.ministries
