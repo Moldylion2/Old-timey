@@ -342,7 +342,7 @@ Q.cpgb_in_government = 0;
 Q.election_count = 0;
 Q.election_count = 1;
 
-Q.in_conservative_majority = 0;
+Q.in_tories_majority = 1
 Q.in_labour_majority = 0;
 Q.in_liberals_majority = 0;
 Q.in_labour_minority = 0;
