@@ -188,7 +188,7 @@ go-to: rm_main
 Sender has been removed as an advisor. The Leftist faction disapproves.
 
 @remove_lansbury
-title: Remove lansbury
+title: Remove Lansbury
 view-if: lansbury_advisor = 1
 tags: remove_advisor
 on-arrival: lansbury_advisor = 0; left_dissent += 3; n_advisors -= 1
