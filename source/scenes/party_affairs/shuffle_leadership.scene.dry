@@ -194,7 +194,7 @@ tags: remove_advisor
 on-arrival: lansbury_advisor = 0; left_dissent += 3; n_advisors -= 1
 go-to: rm_main
 
-lansbury has been removed as an advisor. The Leftist faction disapproves.
+Lansbury has been removed as an advisor. The Leftist faction disapproves.
 
 @remove_seydewitz
 title: Remove Seydewitz
@@ -487,16 +487,16 @@ tags: left_advisor
 Toni Sender is now an advisor.
 
 @add_lansbury
-title: Kurt lansbury
-subtitle: Kurt lansbury is a lawyer, anti-militarist activist, and Reichstag member. {!<br><br>!}[? if difficulty < 0 : Actions - Building the Left, Cooperation with the KPD, Against Toleration ?]
+title: George Lansbury
+subtitle: George Lansbury is a lawyer, anti-militarist activist, and Reichstag member. {!<br><br>!}[? if difficulty < 0 : Actions - Building the Left, Cooperation with the KPD, Against Toleration ?]
 is-card: true
-card-image: img/portraits/lansburyKurt.jpg
+card-image: img/portraits/georgelansbury.jpg
 view-if: lansbury_advisor = 0 and n_advisors < 3 and left_split = 0
 on-arrival: lansbury_advisor = 1; n_advisors += 1; left_strength += 5
 go-to: advisor_menu
 tags: left_advisor
 
-Kurt lansbury is now an advisor.
+Goerge Lansbury is now an advisor.
 
 @add_seydewitz
 title: Max Seydewitz
