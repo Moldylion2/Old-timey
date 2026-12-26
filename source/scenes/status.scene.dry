@@ -60,7 +60,7 @@ Resources available: [+ resources +]
 <span style="color: #E4003B;">**Labour**</span> position: [? if labour_toleration : toleration ?][? if labour_in_government : in government ?][? if labour_toleration == 0 and labour_in_government == 0 and labour_caretaker == 0 : opposition ?][? if labour_caretaker : caretaker government ?]
 
 
-[? if labour_in_government = 1 and in_labour_majority != 1: <span style="color: #FAA61A;">**Liberal**</span> dissent: [+ coalition_dissent : coalition_dissent +] ?]
+[? if labour_in_government == 1 and in_labour_majority != 1: <span style="color: #FAA61A;">**Liberal**</span> dissent: [+ coalition_dissent : coalition_dissent +] ?]
 
 [? if labour_in_government and (in_left_front or in_popular_front): <span style="color: #8B0000;">**CPGB**</span> dissent: [+ cpgb_coalition_dissent : coalition_dissent +] ?]
 
@@ -80,10 +80,10 @@ Parliament composition:
 <svg id='status_parliament' viewBox="-80 -100 800 350" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" ></svg>
 </div>
 
-{!<span class="tooltip-text" title="The Labour Party"style="color: #E4003B;">!}**Labour**{!</span>!}: [+ labour_seats +] ([+ labour_r +]%)   
-{!<span class="tooltip-text" title="The Conservative Party"style="color: #0087DC;">!}**Tories**{!</span> !}: [+ tories_seats +] ([+ tories_r +]%)
-{!<span class="tooltip-text" title="The Liberal Party"style="color: #FFBF00;">!}**Liberals**{!</span>!}: [+ liberals_seats +] ([+ liberals_r +]%)
-{!<span class="tooltip-text" title="The Communist Party of Great Britain"style="color: #8B0000;">!}**CPGB**{!</span>:!}: [+ cpgb_seats +] ([+ cpgb_r +]%)
+{!<span class="tooltip-text" title="The Labour Party" style="color: #E4003B;">!}**Labour**{!</span>!}: [+ labour_seats +] ([+ labour_r +]%)   
+{!<span class="tooltip-text" title="The Conservative Party" style="color: #0087DC;">!}**Tories**{!</span> !}: [+ tories_seats +] ([+ tories_r +]%)
+{!<span class="tooltip-text" title="The Liberal Party" style="color: #FFBF00;">!}**Liberals**{!</span>!}: [+ liberals_seats +] ([+ liberals_r +]%)
+{!<span class="tooltip-text" title="The Communist Party of Great Britain" style="color: #8B0000;">!}**CPGB**{!</span>:!}: [+ cpgb_seats +] ([+ cpgb_r +]%)
 <span style="color: #909090;">**Others**</span>: [+ other_seats +] ([+ other_r +]%)
 
 [? if labour_in_government == 1 : Budget: [+ budget +] ?]
@@ -99,7 +99,7 @@ Unemployment: [+ unemployed_2 +]%
 Economic growth: [+ economic_growth_2 +]%
 
 
-# = Public Opinion
+= Public Opinion
 
 @politics
 
@@ -130,11 +130,11 @@ Economic growth: [+ economic_growth_2 +]%
 
 <span class="tooltip-text" title="The Labour Party" style="color: #E4003B;">**Labour**</span>: <span class="tooltip-text" title="The Labour Party" style="color: #E4003B;">Fabian Socialism</span> ([+ labour_leader +])
 
-<span class="tooltip-text" title="The Conservative Party" style="color: #0087DC;">**Tories** [? if tories_party_leader = "Baldwin" : </span>: <span class="tooltip-text" title="One Nation conservatism (or Toryism) is the moderate wing of the conservative party, being paternalistic and open to occasional progressive reforms on things like employment rights. The name stemming from the title of former Tory Prime Minister Benjamin Disraeli's fiction novel 'Sybil, or The Two Nations' about an aristocrat politician who falls in love with a working class woman and realisies the hardship regular victorians faced and so strived to want to 'close the gap between the 2 nations' aiming for a slightly more equal nation. Only slightly though..." style="color: #0087DC;">One Nation Conservatism</span> ?] [? if tories_party_leader = "Chamberlain" : #0087DC;">Tory Unionism</span> ?] ([+ tories_party_leader +])
+<span class="tooltip-text" title="The Conservative Party" style="color: #0087DC;">**Tories**</span> [? if tories_party_leader == "Baldwin" : <span style="color: #0087DC;">One Nation Conservatism</span> ?] [? if tories_party_leader == "Chamberlain" : <span style="color: #0087DC;">Tory Unionism</span> ?] ([+ tories_party_leader +])
 
-<span class="tooltip-text" title="The Liberal Party" style="color: #FAA61A;">**Liberals** [? if liberals_party_leader = "Asquith" : </span>: <span style="color: #FAA61A;">New Liberalism</span> ?] [? if liberals_party_leader = "Lloyd George" : </span>: <span style="color: #FAA61A;">Proto-Keynesianism</span> ?] [? if liberals_party_leader = "Mond" : #0087DC;">Liberal Corporatism</span> ?] ([+ liberals_party_leader +])   
+<span class="tooltip-text" title="The Liberal Party" style="color: #FAA61A;">**Liberals**</span> [? if liberals_party_leader == "Asquith" : <span style="color: #FAA61A;">New Liberalism</span> ?] [? if liberals_party_leader == "Lloyd George" : <span style="color: #FAA61A;">Proto-Keynesianism</span> ?] [? if liberals_party_leader == "Mond" : <span style="color: #0087DC;">Liberal Corporatism</span> ?] ([+ liberals_party_leader +])   
 
-<span class="tooltip-text" title="Communist Party of Great Britain" style="color: #8B0000;">**CPGB** [? if cpgb_party_leader = "Inkpin" : </span>: <span style="color: #8B0000;">Leninism</span> ?] [? if cpgb_party_leader = "Campbell" : <span style="color: #8B0000;">United front Marxism</span> ?] [? if cpgb_party_leader = "Pollitt" : <span style="color: #8B0000;">Stalinism</span> ?] ([+ cpgb_party_leader +])
+<span class="tooltip-text" title="Communist Party of Great Britain" style="color: #8B0000;">**CPGB**</span> [? if cpgb_party_leader == "Inkpin" : <span style="color: #8B0000;">Leninism</span> ?] [? if cpgb_party_leader == "Campbell" : <span style="color: #8B0000;">United front Marxism</span> ?] [? if cpgb_party_leader == "Pollitt" : <span style="color: #8B0000;">Stalinism</span> ?] ([+ cpgb_party_leader +])
 
 
 
@@ -143,7 +143,7 @@ Economic growth: [+ economic_growth_2 +]%
 = Government
 
 <div style="display: flex;gap: 5px;margin-bottom: 5px;margin-left: -3px;">[? if king == "George V": <img src="img/portraits/King_George_1923.jpg" style="width: 50%; height: 200px;"> ?]
-[? if prime_minister == "Baldwin": <img src="img/portraits/Stanley_Baldwin_1920s.jpg" style="width: 50%; height: 200px;"></div> ?][? if prime_minister == "MacDonald": <img src="img/portraits/MacDonaldRamsay.jpg" style="width: 50%; height: 200px;"></div> ?][? if prime_minister == "Asquith": <img src="img/portraits/Asquith_portrait_old.jpg" style="width: 50%; height: 200px;"></div> ?][? if prime_minister == "Lloyd George": <img src="img/portraits/david_lloyd_george.jpg" style="width: 50%; height: 200px;"></div> ?][? if prime_minister == "Chamberlain": <img src="img/portraits/austen_chamberlain.jpg" style="width: 50%; height: 200px;"></div> ?][? if prime_minister == "Mond": <img src="img/portraits/Alfred_Mond.jpg" style="width: 50%; height: 200px;"></div> ?]
+[? if prime_minister == "Baldwin": <img src="img/portraits/Stanley_Baldwin_1920s.jpg" style="width: 50%; height: 200px;"> ?][? if prime_minister == "MacDonald": <img src="img/portraits/MacDonaldRamsay.jpg" style="width: 50%; height: 200px;"> ?][? if prime_minister == "Asquith": <img src="img/portraits/Asquith_portrait_old.jpg" style="width: 50%; height: 200px;"> ?][? if prime_minister == "Lloyd George": <img src="img/portraits/david_lloyd_george.jpg" style="width: 50%; height: 200px;"> ?][? if prime_minister == "Chamberlain": <img src="img/portraits/austen_chamberlain.jpg" style="width: 50%; height: 200px;"> ?][? if prime_minister == "Mond": <img src="img/portraits/Alfred_Mond.jpg" style="width: 50%; height: 200px;"> ?]</div>
 
 King: [+ king +] 
 
@@ -151,7 +151,7 @@ HM Government: [? if labour_in_government == 1 and in_labour_minority == 1 and p
 
 Prime Minister: [+ prime_minister +] ([?if prime_minister_party=="I":<span style="color: #808080;">**I**</span>?][?if prime_minister_party=="Labour":<span style="color: #E3000F;">**Labour**</span>?][?if prime_minister_party=="Liberal":<span style="color: #DCCA4A;">**Liberal**</span>?][?if prime_minister_party=="Tory":<span style="color: #0087DC;">**Tory**</span>?][?if prime_minister_party==dvp_name:<span style="color: var(--dvp-color);">**[+ dvp_name +]**</span>?][?if prime_minister_party=="NSDAP":<span style="color: #954B00;">**NSDAP**</span>?])
 
-[? if deputy_prime_minister = 1 :Deputy Prime Minister: [+ deputy_prime_minister +] ([?if prime_minister_party=="Liberal":<span style="color: #DCCA4A;">**Liberal**</span>?]) ?]
+[? if deputy_prime_minister == 1 :Deputy Prime Minister: [+ deputy_prime_minister +] ([?if prime_minister_party=="Liberal":<span style="color: #DCCA4A;">**Liberal**</span>?]) ?]
 
 Chancellor: [+ chancellor_of_the_exchequer +] ([?if chancellor_of_the_exchequer_party=="I":<span style="color: #808080;">**I**</span>?][?if chancellor_of_the_exchequer_party=="Labour":<span style="color: #E3000F;">**Labour**</span>?][?if chancellor_of_the_exchequer_party=="Liberal":<span style="color: #DCCA4A;">**Liberal**</span>?][?if chancellor_of_the_exchequer_party=="Tory":<span style="color: #0087DC;">**Tory**</span>?][?if chancellor_of_the_exchequer_party==dvp_name:<span style="color: var(--dvp-color);">**[+ dvp_name +]**</span>?][?if chancellor_of_the_exchequer_party=="DNVP":<span style="color: #3F7BC1;">**DNVP**</span>?][?if chancellor_of_the_exchequer_party=="DNF":<span style="color: #003755;">**DNF**</span>?][?if chancellor_of_the_exchequer_party=="NSDAP":<span style="color: #954B00;">**NSDAP**</span>?])
 
@@ -174,9 +174,9 @@ Agriculture: [+ agriculture_minister +] ([?if agriculture_minister_party=="I":<s
 
 = Opposition
 
-[? if opposition_party == "Tories" and tories_party_leader = "Baldwin": <div style="display: flex; justify-content: center; gap: 5px; margin-bottom: 5px;">  <img src="img/portraits/Stanley_Baldwin_1920s.jpg"  style="width: 50%; height: 200px;"></div> ?] [? if opposition_party == "Tories" and tories_party_leader = "Chamberlain": <div style="display: flex; justify-content: center; gap: 5px; margin-bottom: 5px;">  <img src="img/portraits/austen_chamberlain.jpg"  style="width: 50%; height: 200px;"></div> ?] [? if opposition_party == "Labour": <div style="display: flex; justify-content: center; gap: 5px; margin-bottom: 5px;"> <img src="img/portraits/MacDonaldRamsay.jpg" style="width: 50%; height: 200px;"></div> ?][? if opposition_party == "Liberals": <div style="display: flex; justify-content: center; gap: 5px; margin-bottom: 5px;"> <img src="img/portraits/Asquith_portrait_old.jpg" style="width: 50%; height: 200px;"></div> ?]
+[? if opposition_party == "Tories" and tories_party_leader == "Baldwin": <div style="display: flex; justify-content: center; gap: 5px; margin-bottom: 5px;">  <img src="img/portraits/Stanley_Baldwin_1920s.jpg"  style="width: 50%; height: 200px;"></div> ?] [? if opposition_party == "Tories" and tories_party_leader == "Chamberlain": <div style="display: flex; justify-content: center; gap: 5px; margin-bottom: 5px;">  <img src="img/portraits/austen_chamberlain.jpg"  style="width: 50%; height: 200px;"></div> ?] [? if opposition_party == "Labour": <div style="display: flex; justify-content: center; gap: 5px; margin-bottom: 5px;"> <img src="img/portraits/MacDonaldRamsay.jpg" style="width: 50%; height: 200px;"></div> ?][? if opposition_party == "Liberals": <div style="display: flex; justify-content: center; gap: 5px; margin-bottom: 5px;"> <img src="img/portraits/Asquith_portrait_old.jpg" style="width: 50%; height: 200px;"></div> ?]
 
-Leader of the Opposition: [? if opposition_party == "Tories": Baldwin (<span style="color: #0087DC;">**Tory**</span>) ?] [? if opposition_party == "Tories" and tories_party_leader = "Chamberlain": (<span style="color: #0087DC;">**Tory**</span>) ?] [? if opposition_party == "Labour": MacDonald (<span style="color: #E3000F;">**Labour**</span>) ?] [? if opposition_party == "Liberals": Asquith (<span style="color: #DCCA4A;">**Liberal**</span>) ?] 
+Leader of the Opposition: [? if opposition_party == "Tories": Baldwin (<span style="color: #0087DC;">**Tory**</span>) ?] [? if opposition_party == "Tories" and tories_party_leader == "Chamberlain": (<span style="color: #0087DC;">**Tory**</span>) ?] [? if opposition_party == "Labour": MacDonald (<span style="color: #E3000F;">**Labour**</span>) ?] [? if opposition_party == "Liberals": Asquith (<span style="color: #DCCA4A;">**Liberal**</span>) ?] 
 
 Chancellor: [? if opposition_party == "Tories": [+ tories_chancellor_of_the_exchequer_party +] (<span style="color: #0087DC;">**Tory**</span>)?][? if opposition_party == "Labour": [+ labour_chancellor_of_the_exchequer_party +] (<span style="color: #E3000F;">**Labour**</span>)?][? if opposition_party == "Liberals": [+ liberals_chancellor_of_the_exchequer_party +] (<span style="color: #DCCA4A;">**Liberal**</span>)?]
 
@@ -190,7 +190,7 @@ Attorney General: [? if opposition_party == "Tories": [+ tories_attorney_general
 
 Foreign: [? if opposition_party == "Tories": [+ tories_foreign_minister_party +] (<span style="color: #0087DC;">**Tory**</span>)?][? if opposition_party == "Labour": [+ labour_foreign_minister_party +] (<span style="color: #E3000F;">**Labour**</span>)?][? if opposition_party == "Liberals": [+ liberals_foreign_minister_party +] (<span style="color: #DCCA4A;">**Liberal**</span>)?]
 
-War Office: [? if opposition_party == "Tories": [+ tories_secretary_of_state_for_war_party +] (<span style="color: #0087DC;">**Tory**</span>)?][? if opposition_party == "Labour": [+ labour_secretary_of_state_for_war_party +] (<span style="color: #E3000F;">**Labour**</span>)?][? if opposition_party == "Liberals": [+ liberals_secretary_of_state_for_war_party +] (<span style="color: #DCCA4A;">**Liberal**</span>)?]
+War Office: [? if opposition_party == "Tories": [+ tories_secretary_of_state_for_war_party +] (<span style="color: #0087DC;">**Tory**</span>)?][? if opposition_party == "Labour": [+ labour_secretary_of_state_for_war_party +] (<span style="color: #E3000F;">**Labour**</span>)?][? if opposition_party == "Liberals": [+ liberals_secretary_of_the_exchequer_party +] (<span style="color: #DCCA4A;">**Liberal**</span>)?]
 
 Agriculture: [? if opposition_party == "Tories": [+ tories_agriculture_minister_party +] (<span style="color: #0087DC;">**Tory**</span>)?][? if opposition_party == "Labour": [+ labour_agriculture_minister_party +] (<span style="color: #E3000F;">**Labour**</span>)?][? if opposition_party == "Liberals": [+ liberals_agriculture_minister_party +] (<span style="color: #DCCA4A;">**Liberal**</span>)?]
 
@@ -297,4 +297,3 @@ Rural: <span style="color: #8B0000;">**CPGB**</span>: [+ rural_cpgb_display +]%,
 Unemployed: <span style="color: #8B0000;">**CPGB**</span>: [+ unemployed_cpgb_display +]%, <span style="color: #E3000F;">**Labour**</span>: [+ unemployed_labour_display +]%, <span style="color: #0087DC;">**Tories**</span>: [+ unemployed_tories_display +]%, <span style="color: #DCCA4A;">**Liberals**</span>: [+ unemployed_liberals_display +]%, <span style="color: #909090;">**Others**</span>: [+ unemployed_other_display +]%
 
 Catholics: <span style="color: #8B0000;">**CPGB**</span>: [+ catholics_cpgb_display +]%, <span style="color: #E3000F;">**Labour**</span>: [+ catholics_labour_display +]%, <span style="color: #0087DC;">**Tories**</span>: [+ catholics_tories_display +]%, <span style="color: #DCCA4A;">**Liberals**</span>: [+ catholics_liberals_display +]%, <span style="color: #909090;">**Others**</span>: [+ catholics_other_display +]%
-
