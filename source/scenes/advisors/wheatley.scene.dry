@@ -7,7 +7,7 @@ new-page: true
 
 = John Wheatley
 
-John Wheatley is the [? if labour_in_government = 0 : Shadow Minister for Health. ?] [? if labour_in_government = 1 : Minister for Health. ?] A long time advocate of public housing and supports government subsidisation of council house construction.
+John Wheatley is the [? if labour_in_government == 0: Shadow Minister for Health. ?] [? if labour_in_government == 1: Minister for Health. ?] A long time advocate of public housing and supports government subsidisation of council house construction.
 - @class_struggle
 - @socialist_youth
 - @against_toleration
