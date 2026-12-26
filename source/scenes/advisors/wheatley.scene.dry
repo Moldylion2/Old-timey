@@ -1,14 +1,13 @@
-title: Max Seydewitz
+title: John Wheatley
 is-pinned-card: true
 tags: advisor, left
-card-image: img/portraits/SeydewitzMax.jpg
+card-image: img/portraits/John_Wheatley.jpg
 view-if: seydewitz_advisor = 1
 new-page: true 
 
-= Max Seydewitz
+= John Wheatley
 
-Max Seydewitz is a former leader of the youth wing, current supporter of the left wing of the SPD, and advocates for class struggle.
-
+John Wheatley is the [? if labour_in_government = 0 : Shadow Minister for Health. ?] [? if labour_in_government = 1 : Minister for Health. ?] A long time advocate of public housing and supports government subsidisation of council house construction.
 - @class_struggle
 - @socialist_youth
 - @against_toleration
