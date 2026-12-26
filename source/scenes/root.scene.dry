@@ -556,7 +556,12 @@ Q.sh_ban_timer = 0;
 Q.liberals_ultimatum_timer = 0;
 Q.march_on_berlin_timer = 0;
 Q.ministry_number = 0.1;
-Q.government_number = 1;
+Q.baldwin_government_number = 1;
+Q.macdonald_government_number = 0;
+Q.chamberlain_government_number = 0;
+Q.asquith_government_number = 0;
+Q.lloyd_government_number = 0;
+Q.mond_government_number = 0;
 Q.baldwin_ministry = 0.1;
 
 
