@@ -10,7 +10,7 @@ new-page: true
 Lansbury is a Labour MP on the left of the party. The former Mayor of Poplar is known for leading the so called "Poplar rates rebellion" sending him to jail for refusing to give his raised taxes to the government, instead wishing to put them to a £4 equal minimum wage for men and women.  
 
 - @building_the_left
-- @cpgb_cooperation
+- @kpd_cooperation
 - @against_toleration
 - @root: Return to main
 
@@ -23,7 +23,7 @@ on-arrival: advisor_action_timer = 6; left_strength += 6; left_dissent -= 8; ref
 
 We have increased the strength of the Labour left faction.
 
-@cpgb_cooperation
+@kpd_cooperation
 title: Cooperation with the CPGB
 subtitle: Push the party to be more friendly towards the CPGB.
 unavailable-subtitle: [? if advisor_action_timer > 0 : [+ advisor_action_timer +] months before next advisor action. ?]
