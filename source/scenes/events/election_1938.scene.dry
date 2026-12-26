@@ -176,6 +176,8 @@ Q.in_labour_majority = 0;
 Q.in_tories_minority = 0;
 Q.in_liberals_minority = 0;
 Q.in_labour_minority = 0;
+Q.lib_con_coalition = 0;
+Q.lib_lab-coalition = 0;
 
 var election_result = {'date': new Date(Q.year, Q.month - 1)};
 for (var party of Q.parties) {
@@ -284,7 +286,7 @@ on-arrival: opposition_party = "Labour";
 title: Tory-Liberal Majority
 choose-if: liberals + tories >= 50 
 unavailable-subtitle: The coalition didn't win a majority
-on_arrival: prime_minister = "Chamberlain"; prime_minister_party = "Tory"; tories_in_government = 1; liberals_in_government = 1; deputy_prime_minister = 1; deputy_prime_minister = "Lloyd George"; prime_minister_party = "Liberal"; opposition_party = "Labour"; foreign_minister_party = "Liberal"; foreign_minister = "Simon"; home_secretary_party = "Liberal"; home_secretary = "Samuel"; attorney_general_party = "Liberal"; attorney_general = "Hopkinson"; labour_minister_party = "Tory"; labour_minister = "Steel-Maitland"; secretary_of_state_for_war_party = "Tory"; secretary_of_state_for_war = "Worthington-Evans"; health_minister_party = "Tory"; health_minister = "N.Chamberlain"; chancellor_of_the_exchequer_party = "Tory"; chancellor_of_the_exchequer = "Churchill"; agriculture_minister_party = "Tory"; agriculture_minister = "Wood";
+on_arrival: prime_minister = "Chamberlain"; prime_minister_party = "Tory"; tories_in_government = 1; liberals_in_government = 1; lib_con_coalition = 1; deputy_prime_minister = 1; deputy_prime_minister = "Lloyd George"; prime_minister_party = "Liberal"; opposition_party = "Labour"; foreign_minister_party = "Liberal"; foreign_minister = "Simon"; home_secretary_party = "Liberal"; home_secretary = "Samuel"; attorney_general_party = "Liberal"; attorney_general = "Hopkinson"; labour_minister_party = "Tory"; labour_minister = "Steel-Maitland"; secretary_of_state_for_war_party = "Tory"; secretary_of_state_for_war = "Worthington-Evans"; health_minister_party = "Tory"; health_minister = "N.Chamberlain"; chancellor_of_the_exchequer_party = "Tory"; chancellor_of_the_exchequer = "Churchill"; agriculture_minister_party = "Tory"; agriculture_minister = "Wood";
 
 The anti socialist coalition has won the election. 
 
