@@ -177,7 +177,7 @@ Q.in_tories_minority = 0;
 Q.in_liberals_minority = 0;
 Q.in_labour_minority = 0;
 Q.lib_con_coalition = 0;
-Q.lib_lab-coalition = 0;
+Q.lib_lab_coalition = 0;
 
 var election_result = {'date': new Date(Q.year, Q.month - 1)};
 for (var party of Q.parties) {
