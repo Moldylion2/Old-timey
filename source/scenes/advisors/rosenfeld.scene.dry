@@ -1,16 +1,16 @@
-title: Kurt Rosenfeld
+title: George Lansbury
 is-pinned-card: true
 tags: advisor, left
-card-image: img/portraits/RosenfeldKurt.jpg
-view-if: rosenfeld_advisor = 1
+card-image: img/portraits/George-Lansbury.jpg
+view-if: lansbury_advisor = 1
 new-page: true 
 
-= Kurt Rosenfeld
+= George Lansbury
 
-Rosenfeld works as a lawyer in Berlin who defends left-wing individuals and causes. He favors cooperation with the KPD and a path of class struggle for the SPD.
+Lansbury is a Labour MP on the left of the party. The former Mayor of Poplar is known for leading the so called "Poplar rates rebellion" sending him to jail for refusing to give his raised taxes to the government, instead wishing to put them to a £4 equal minimum wage for men and women.  
 
 - @building_the_left
-- @kpd_cooperation
+- @cpgb_cooperation
 - @against_toleration
 - @root: Return to main
 
@@ -21,16 +21,16 @@ unavailable-subtitle: [? if advisor_action_timer > 0 : [+ advisor_action_timer +
 choose-if: advisor_action_timer = 0
 on-arrival: advisor_action_timer = 6; left_strength += 6; left_dissent -= 8; reformist_dissent += 2
 
-We have increased the strength of the left faction with the SPD.
+We have increased the strength of the Labour left faction.
 
 @kpd_cooperation
-title: Cooperation with the KPD
-subtitle: Push the party to be more friendly towards the KPD.
+title: Cooperation with the CPGB
+subtitle: Push the party to be more friendly towards the CPGB.
 unavailable-subtitle: [? if advisor_action_timer > 0 : [+ advisor_action_timer +] months before next advisor action. ?]
 choose-if: advisor_action_timer = 0
 on-arrival: advisor_action_timer = 6; left_strength += 5; cpgb_relation += 4*(1-dissent); reformist_dissent += 2; communist_coalition += 1 if kpd_cooperation_seen <= 1; kpd_cooperation_seen += 1
 
-Through his work, Rosenfeld has defended individual KPD members; this should make some connections possible.
+Through his work, Rosenfeld has defended individual CPGB members; this should make some connections possible.
 
 @against_toleration
 title: Against toleration
