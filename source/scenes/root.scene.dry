@@ -571,7 +571,7 @@ Q.snowden_advisor = 1; // Philip Snowden
 Q.sender_advisor = 0; // Toni Sender
 Q.levi_advisor = 0; // Paul Levi
 Q.levi_dead = 0;
-Q.rosenfeld_advisor = 0; // Kurt Rosenfeld
+Q.lansbury_advisor = 0; // Kurt lansbury
 Q.seydewitz_advisor = 0; // Max Seydewitz
 Q.wilkinson_advisor = 0 // Ellen Wilkinson
 // centrist alternate advisors
