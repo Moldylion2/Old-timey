@@ -572,7 +572,7 @@ Q.sender_advisor = 0; // Toni Sender
 Q.levi_advisor = 0; // Paul Levi
 Q.levi_dead = 0;
 Q.lansbury_advisor = 0; // George Lansbury
-Q.seydewitz_advisor = 0; // Max Seydewitz
+Q.wheatley_advisor = 0; // John Wheatley
 Q.wilkinson_advisor = 0 // Ellen Wilkinson
 // centrist alternate advisors
 Q.pfulf_advisor = 0; // Antonie Pfülf

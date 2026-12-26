@@ -196,14 +196,14 @@ go-to: rm_main
 
 Lansbury has been removed as an advisor. The Leftist faction disapproves.
 
-@remove_seydewitz
-title: Remove Seydewitz
-view-if: seydewitz_advisor = 1
+@remove_wheatley
+title: Remove wheatley
+view-if: wheatley_advisor = 1
 tags: remove_advisor
-on-arrival: seydewitz_advisor = 0; left_dissent += 3; n_advisors -= 1
+on-arrival: wheatley_advisor = 0; left_dissent += 3; n_advisors -= 1
 go-to: rm_main
 
-Seydewitz has been removed as an advisor. The Leftist faction disapproves.
+Wheatley has been removed as an advisor. The Leftist faction disapproves.
 
 @remove_wilkinson
 title: Remove Wilkinson
@@ -498,17 +498,17 @@ tags: left_advisor
 
 Goerge Lansbury is now an advisor.
 
-@add_seydewitz
-title: Max Seydewitz
-subtitle: Max Seydewitz is a former leader of the youth wing, current supporter of the left wing of the SPD, and advocates for class struggle. {!<br><br>!}[? if difficulty < 0 : Actions - Rally for Class Struggle, Socialist Youth, Against Toleration ?]
+@add_wheatley
+title: John Wheatley
+subtitle: John Wheatley is a former leader of the youth wing, current supporter of the left wing of the SPD, and advocates for class struggle. {!<br><br>!}[? if difficulty < 0 : Actions - Rally for Class Struggle, Socialist Youth, Against Toleration ?]
 is-card: true
-card-image: img/portraits/SeydewitzMax.jpg
-view-if: seydewitz_advisor = 0 and n_advisors < 3 and left_split = 0
-on-arrival: seydewitz_advisor = 1; n_advisors += 1; left_strength += 5
+card-image: img/portraits/John_Wheatley.jpg
+view-if: wheatley_advisor = 0 and n_advisors < 3 and left_split = 0
+on-arrival: wheatley_advisor = 1; n_advisors += 1; left_strength += 5
 go-to: advisor_menu
 tags: left_advisor
 
-Max Seydewitz is now an advisor.
+John Wheatley is now an advisor.
 
 @add_wilkinson
 title: Ellen Wilkinson
