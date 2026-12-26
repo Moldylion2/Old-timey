@@ -24,7 +24,7 @@ The <span style="color: #FAA61A;">**Liberal**</span> Party chooses to side with 
 - @prove: Prove them wrong
 
 @prove
-on-arrival: on-arrival: {!
+on-arrival: {!
 if (Q.prime_minister == "MacDonald") {
     Q.macdonald_government_number = (Q.macdonald_government_number || 0) + 1;
 }
