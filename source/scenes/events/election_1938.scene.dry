@@ -170,6 +170,12 @@ Q.kpd_coalition_dissent = 0;
 Q.labour_in_government = 0;
 Q.tories_in_government = 0;
 Q.liberals_in_government = 0;
+Q.in_tories_majority = 0;
+Q.in_liberals_majority = 0;
+Q.in_labour_majority = 0;
+Q.in_tories_minority = 0;
+Q.in_liberals_minority = 0;
+Q.in_labour_minority = 0;
 
 var election_result = {'date': new Date(Q.year, Q.month - 1)};
 for (var party of Q.parties) {
