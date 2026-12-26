@@ -23,7 +23,7 @@ on-arrival: advisor_action_timer = 6; left_strength += 6; left_dissent -= 8; ref
 
 We have increased the strength of the Labour left faction.
 
-@kpd_cooperation
+@cpgb_cooperation
 title: Cooperation with the CPGB
 subtitle: Push the party to be more friendly towards the CPGB.
 unavailable-subtitle: [? if advisor_action_timer > 0 : [+ advisor_action_timer +] months before next advisor action. ?]
