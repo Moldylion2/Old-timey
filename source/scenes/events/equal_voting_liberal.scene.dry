@@ -1,0 +1,23 @@
+title: The Liberals Equalise Female Voting Age   
+new-page: true
+subtitle: Very Liberal!
+view-if: if year = 1925 and month = 5
+max-visits: 1
+on-arrival: dawes_plan_negotiation = 1; dawes_plan_agreed = 1 
+tags: event
+#face-image: img/portraits/StresemannGustav.jpg
+
+= Equal Franchise Act 
+
+The <span style="color: #FAA61A;">**Liberal**</span> Government has now officially passed the "Equal Franchise Act". The bill that equalises the age of suffrage for Women within the United Kingdom with men. We vote to pass it along with most of the Tories. What a true moment of bipartisanship!
+
+The Liberals show their bonafides as the 'real social reformers' in Britain.
+
+
+- @step_forward
+
+@step_forward
+title: Is Liberalism based?
+on-arrival: unemployed_liberals += 3; workers_labour += 2; new_middle_liberals += 2; old_middle_tories += 2; rural_tories += 2;
+
+This might hurt our reputation.
