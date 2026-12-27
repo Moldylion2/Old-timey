@@ -1,0 +1,23 @@
+title: Labour Equalise Female Voting Age   
+new-page: true
+subtitle: The press claim its a sign of the times.
+view-if: equal_suffrage = 1
+max-visits: 1
+on-arrival: dawes_plan_negotiation = 1; dawes_plan_agreed = 1 
+tags: event
+#face-image: img/portraits/StresemannGustav.jpg
+
+= Equal Franchise Act 
+
+The <span style="color: #E4003B;">**Labour**</span> Government has now officially passed the "Equal Franchise Act". The bill that equalises the age of suffrage for Women within the United Kingdom with men. The Liberals voted along with us, along with most of the Tories. But the gesture is hollow, they voted now but where was this in 1918 when univseral suffrage for men was granted?
+
+Its clear now for all to see that <span style="color: #E4003B;">**Labour**</span> is the party of equality and true social justice!
+
+
+- @step_forward
+
+@step_forward
+title: W Women
+on-arrival: unemployed_tories += 3; workers_labour += 2; new_middle_tories += 2; old_middle_tories += 2; rural_tories += 2;
+
+More votes for Labour!
