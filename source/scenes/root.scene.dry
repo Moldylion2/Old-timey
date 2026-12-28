@@ -280,6 +280,19 @@ Q.n = 2;
 Q.zinoviev_letter = 0;
 Q.zinoviev_foiled = 0;
 Q.mond_turner_finished = 0
+Q.liberals_goals_seen = 0;
+Q.welfare_goal = 0;
+Q.foreign_goal = 0;
+Q.agriculture_goal = 0;
+Q.economy_goal = 0;
+Q.finance_goal = 0;
+Q.labor_goal = 0;
+Q.reichswehr_goal = 0;
+Q.capital_levy_goal = 1;
+Q.tax_goal = 0;
+Q.communists_goal = 0;
+Q.electoral_goal = 0;
+Q.womens_goal = 0;
 
 // Current Parliament composition
 // % of Parliament in July 1923
